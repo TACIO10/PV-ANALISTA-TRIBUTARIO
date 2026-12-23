@@ -7,7 +7,7 @@
     <title data-campo="titulo_pagina">Memória Musical · Analista-Tributário da Receita Federal</title>
     <meta name="description" content="Memória Musical é o app com o edital de Analista-Tributário em música. Você revisa no carro, na fila e na academia.">
     <meta name="robots" content="noindex, nofollow">
-    <meta name="site-versao" content="2026-12-22.1">
+    <meta name="site-versao" content="2026-12-22.2">
     <meta name="theme-color" content="#06211F">
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 
@@ -19,7 +19,7 @@
             dataProva: '2027-03-21',  // contagem da faixa do topo
             amostras: {               // arquivos de áudio das 3 amostras (ex.: 'audio/tributaria.mp3')
                 tributaria: 'audio/lucro-real.mp3',
-                aduaneira: '',
+                irpf: 'audio/irpf-retencao-e-ajuste.mp3',
                 cbs: 'audio/o-mapa-da-reforma.mp3'
             },
             repassar: ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'gclid'],
@@ -1306,9 +1306,9 @@ main .titulo-secao, main .subtitulo-secao, .hero__titulo, .hero__subtitulo, .num
                         <div><h3 data-campo="beneficio_titulo_1">Legislação Tributária</h3><p data-campo="beneficio_texto_1">Lucro Real: Adições, Exclusões e Compensações</p></div>
                         <div class="amostra__tempo" aria-hidden="true"><i></i></div>
                     </article>
-                    <article class="card-beneficio amostra" data-entrada data-amostra="aduaneira" style="--atraso:100ms">
-                        <button class="amostra__play" type="button" aria-label="Tocar a amostra de Legislação Aduaneira"><svg class="i-play" aria-hidden="true"><use href="#i-play"/></svg><svg class="i-pausa" aria-hidden="true"><use href="#i-pausa"/></svg></button>
-                        <div><h3 data-campo="beneficio_titulo_2">Legislação Aduaneira</h3><p data-campo="beneficio_texto_2"><mark class="falta">[INSERIR nome da faixa e estilo]</mark></p></div>
+                    <article class="card-beneficio amostra" data-entrada data-amostra="irpf" style="--atraso:100ms">
+                        <button class="amostra__play" type="button" aria-label="Tocar a amostra de Imposto de Renda"><svg class="i-play" aria-hidden="true"><use href="#i-play"/></svg><svg class="i-pausa" aria-hidden="true"><use href="#i-pausa"/></svg></button>
+                        <div><h3 data-campo="beneficio_titulo_2">Imposto de Renda</h3><p data-campo="beneficio_texto_2">IRPF: Retenção na Fonte e Ajuste Anual</p></div>
                         <div class="amostra__tempo" aria-hidden="true"><i></i></div>
                     </article>
                     <article class="card-beneficio amostra" data-entrada data-amostra="cbs" style="--atraso:200ms">
