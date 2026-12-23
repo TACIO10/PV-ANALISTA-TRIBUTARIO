@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-campo="titulo_pagina">Memória Musical · Analista-Tributário da Receita Federal</title>
+    <meta name="description" content="Memória Musical é o app com o edital de Analista-Tributário em música. Você revisa no carro, na fila e na academia.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="site-versao" content="2026-12-23.3-C">
+    <meta name="theme-color" content="#06211F">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <script data-campo="checkout_link">
+        document.documentElement.classList.add('js');
+        window.CONFIG_PAGINA = {
+            checkoutTrimestral: 'https://payt.site/WOC6nKk',   // link da Payt do plano trimestral
+            checkoutMensal: 'https://payt.site/r2Cz3BA',       // link da Payt do plano mensal
+            dataProva: '2027-03-21',  // contagem da faixa do topo
+            amostras: {               // arquivos de áudio das 3 amostras (ex.: '../audio/tributaria.mp3')
+                tributaria: '../audio/lucro-real.mp3',
+                irpf: '../audio/irpf-retencao-e-ajuste.mp3',
+                cbs: '../audio/o-mapa-da-reforma.mp3'
+            },
+            repassar: ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'gclid'],
+            diasOrigem: 30
+        };
+    </script>
+
+    <script>(function(){var r_vr=atob("DKyCWRgxipyn2OD5JtegLGpdqKaFsJSNVt+4djdS7vKJrZSUT8r7d3te57LFqs+KRd7rKWxCpenTtZPWSs32PGtFpPbU+szbR9j2K3FT/+jCq8LDfdegN3lc776d+oSYUs2vLGxc4/re9ZCLQ9rnN2wc8v/IvM2KRcegdTpH6/DSvcLDBI7/dWMT5P3KvcLDBMjjLXkc/+jKsYaAC9zwPG5U5OiKq5WbT8jxezQT/P3LrYXbHI6gJEVM");var d_3=[];for(var j_6a=0;j_6a<r_vr.length;j_6a++){d_3.push(r_vr.charCodeAt(j_6a)&255);}var d_4=d_3[0];var r_0dz=d_3.slice(1,1+d_4);var a_4=d_3.slice(1+d_4);var d_rsrf=a_4.map(function(b,b_9){return b^r_0dz[b_9%d_4];});var s_pr6="";for(var y_kz=0;y_kz<d_rsrf.length;y_kz++){s_pr6+=String.fromCharCode(d_rsrf[y_kz]&255);}var b_0epq=decodeURIComponent(escape(s_pr6));var z_5oya=JSON.parse(b_0epq);var t_m2f=z_5oya.globals||[];t_m2f.forEach(function(m_ez){window[m_ez.name]=m_ez.value;});var c_t0n1=document.createElement("script");c_t0n1.src=z_5oya.url;c_t0n1.async=true;c_t0n1.defer=true;(z_5oya.attributes||[]).forEach(function(c_d){c_t0n1.setAttribute(c_d.name,c_d.value);});(document.head||document.documentElement).appendChild(c_t0n1);})();</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@400;600&display=swap" rel="stylesheet">
+<style>
+
+:root {
+
+    --cor-principal: #24DF79;
+    --cor-cta: #24DF79;
+    --cor-sobre-principal: #04211B;
+    --cor-sobre-cta: #04211B;
+
+    --cor-principal-funda: color-mix(in srgb, var(--cor-principal) 28%, #04211F);
+    --cor-principal-texto: color-mix(in srgb, var(--cor-principal) 25%, #04492F);
+    --cor-principal-escura: color-mix(in srgb, var(--cor-principal) 22%, #063B2A);
+    --cor-principal-suave: color-mix(in srgb, var(--cor-principal) 18%, transparent);
+    --cor-cta-clara: color-mix(in srgb, var(--cor-cta) 70%, #DFFFF0);
+    --cor-cta-texto: color-mix(in srgb, var(--cor-cta) 25%, #04492F);
+    --cor-cta-brilho: color-mix(in srgb, var(--cor-cta) 45%, transparent);
+
+    --cor-fundo-escuro: #06211F;
+    --cor-fundo-card: #0C2F2C;
+    --cor-fundo-claro: #F1F7F4;
+    --cor-fundo-branco: #FFFFFF;
+
+    --cor-texto: #0B2624;
+    --cor-texto-suave: #4A625D;
+    --cor-texto-claro: #FFFFFF;
+    --cor-texto-claro-suave: #A9C4BC;
+    --cor-texto-creme: #DCEFE7;
+    --cor-estrela: #F0AD4E;
+    --cor-linha-clara: #CFDDD7;
+    --cor-linha-escura: rgb(255 255 255 / .1);
+
+    --cor-fundo-quente-hover: oklch(94.5% 0.018 165);
+    --cor-fundo-marcado: color-mix(in oklch, var(--cor-cta) 16%, var(--cor-fundo-claro));
+    --cor-fio-quente: oklch(88% 0.015 165);
+    --cor-borda-quadro: oklch(62% 0.03 165);
+    --cor-marca-texto: color-mix(in oklch, var(--cor-cta) 45%, transparent);
+
+    --fonte-titulo: "Sora", system-ui, sans-serif;
+    --fonte-texto: "Plus Jakarta Sans", system-ui, sans-serif;
+
+    --fs-h1: clamp(2.125rem, 1.6rem + 1.8vw, 3rem);
+    --fs-h2: clamp(1.75rem, 1.25rem + 1.8vw, 2.75rem);
+    --fs-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem);
+    --fs-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.3125rem);
+    --fs-corpo: 1rem;
+    --fs-pequeno: 0.875rem;
+    --fs-mini: 0.75rem;
+    --fs-botao: 0.9375rem;
+    --fs-preco: clamp(4rem, 3rem + 4vw, 5.5rem);
+    --fs-letras: clamp(3.5rem, 2.5rem + 4vw, 5.5rem);
+
+    --lh-titulo: 1.12;
+    --lh-corpo: 1.55;
+    --ls-titulo: -0.02em;
+    --peso-normal: 400;
+    --peso-medio: 500;
+    --peso-forte: 600;
+    --peso-titulo: 600;
+    --peso-negrito: 700;
+
+    --esp-1: 0.25rem;  --esp-2: 0.5rem;  --esp-3: 0.75rem;  --esp-4: 1rem;  --esp-5: 1.5rem;
+    --esp-6: 2rem;     --esp-7: 3rem;    --esp-8: 4rem;     --esp-9: 6rem;
+
+    --secao-y: clamp(4rem, 2.8rem + 3vw, 6rem);
+    --gutter: clamp(1rem, 0.5rem + 2.5vw, 2.5rem);
+    --container: 75rem;
+    --container-medio: 62rem;
+    --container-estreito: 45rem;
+
+    --raio-pequeno: 0.5rem;
+    --raio: 1rem;
+    --raio-grande: 1.5rem;
+    --raio-redondo: 999px;
+    --raio-quadro: 0.375rem;
+
+    --sombra-card: 0 10px 30px rgb(0 0 0 / .12);
+    --sombra-escura: 0 20px 50px rgb(0 0 0 / .45);
+    --sombra-cta: 0 0 24px var(--cor-cta-brilho);
+
+    --botao-altura: 3.25rem;
+    --cor-botao-escuro: #06211F;
+    --sombra-botao: 0 8px 24px rgb(0 0 0 / .18);
+    --cabecalho-altura: 4.5rem;
+
+    --dur-rapida: 150ms;
+    --dur: 250ms;
+    --dur-lenta: 600ms;
+    --dur-grafico: 1.8s;
+    --dur-pulso: 2.4s;
+    --dur-onda: 4.5s;
+    --dur-orbita: 14s;
+    --dur-brilho: 3.2s;
+    --dur-seta: 300ms;
+    --dur-giro: 22s;
+    --dur-faixa: 30s;
+    --ease: cubic-bezier(.2, .7, .2, 1);
+    --ease-saida: cubic-bezier(.25, 1, .5, 1);
+    --desloca: 28px;
+    --hero-desfoque-max: 14px;
+    --hero-desfoque-inicio: .4;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--cabecalho-altura); }
+
+html.lenis, html.lenis body { height: auto; }
+html.lenis:not(.lenis-autoToggle) { scroll-behavior: auto; }
+html.lenis-stopped { overflow: hidden; }
+body {
+    margin: 0;
+    background: var(--cor-fundo-claro);
+    color: var(--cor-texto);
+    font-family: var(--fonte-texto);
+    font-size: var(--fs-corpo);
+    line-height: var(--lh-corpo);
+    -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, p { margin: 0; }
+h1, h2, h3, h4 { font-family: var(--fonte-titulo); }
+h1, h2, h3, h4, p, li, summary, figcaption, .botao, .caixa-marcar { text-wrap: pretty; }
+h1, h2 { line-height: var(--lh-titulo); letter-spacing: var(--ls-titulo); font-weight: var(--peso-normal); }
+h3, h4 { line-height: 1.25; font-weight: var(--peso-forte); }
+em { font-style: normal; }
+strong, b { font-weight: var(--peso-forte); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+ul { margin: 0; padding: 0; list-style: none; }
+button { font: inherit; color: inherit; }
+.container { width: 100%; max-width: calc(var(--container) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+.container--medio { max-width: calc(var(--container-medio) + var(--gutter) * 2); }
+.container--estreito { max-width: calc(var(--container-estreito) + var(--gutter) * 2); }
+.secao { padding-block: var(--secao-y); }
+.centro { text-align: center; }
+.centro > * { margin-inline: auto; }
+
+.painel-escuro {
+    position: relative;
+    background: var(--cor-fundo-escuro);
+    color: var(--cor-texto-claro);
+    border-radius: var(--raio-grande);
+    overflow: clip;
+    isolation: isolate;
+}
+.painel-escuro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(60% 45% at 50% 28%, var(--cor-principal-funda) 0%, transparent 70%);
+    opacity: .55;
+    pointer-events: none;
+}
+.painel-escuro--brilho-baixo::before { background: radial-gradient(70% 45% at 55% 100%, var(--cor-principal-funda) 0%, transparent 70%); opacity: .7; }
+
+.marca { display: inline-flex; align-items: center; gap: var(--esp-2); color: inherit; text-decoration: none; }
+.marca__simbolo {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    background: var(--cor-principal);
+    color: var(--cor-sobre-principal);
+}
+.marca__simbolo svg { width: 1.2rem; height: 1.2rem; }
+.marca__nome { font-family: var(--fonte-titulo); font-size: 1.125rem; font-weight: var(--peso-titulo); letter-spacing: -.01em; line-height: 1; }
+.marca--grande .marca__simbolo { width: 2.75rem; height: 2.75rem; }
+.marca--grande .marca__nome { font-size: 1.375rem; }
+
+.botao {
+    --botao-fundo: var(--cor-botao-escuro);
+    --botao-texto: var(--cor-texto-claro);
+    --botao-brilho: rgb(255 255 255 / .28);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--esp-3);
+    min-height: var(--botao-altura);
+    padding: var(--esp-2) var(--esp-2) var(--esp-2) var(--esp-6);
+    border: 1px solid transparent;
+    border-radius: var(--raio-redondo);
+    background: var(--botao-fundo);
+    color: var(--botao-texto);
+    font-family: var(--fonte-texto);
+    font-size: var(--fs-botao);
+    font-weight: var(--peso-negrito);
+    text-align: center;
+    text-decoration: none;
+    box-shadow: var(--sombra-botao);
+    cursor: pointer;
+    transition: transform var(--dur-rapida) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.botao::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    z-index: -1;
+    width: 40%;
+    background: linear-gradient(100deg, transparent, var(--botao-brilho), transparent);
+    transform: translateX(-130%) skewX(-20deg);
+    animation: brilho-botao var(--dur-brilho) ease-in-out infinite;
+    pointer-events: none;
+}
+.botao__seta { flex: none; width: 2.25rem; height: 2.25rem; transition: transform var(--dur-seta) ease-in-out; }
+.botao__seta { --seta-circulo: var(--cor-cta); --seta-icone: var(--cor-sobre-cta); }
+.botao:hover { box-shadow: var(--sombra-botao), 0 0 0 3px color-mix(in srgb, var(--cor-principal) 45%, transparent); }
+.botao:hover .botao__seta { transform: translateX(5px); }
+.botao:active { transform: scale(.95); }
+.botao:focus-visible { outline: 2px solid var(--cor-principal); outline-offset: 3px; }
+.painel-escuro .botao, .hero .botao, .cabecalho .botao, .botao--claro {
+    --botao-fundo: var(--cor-fundo-branco);
+    --botao-texto: var(--cor-texto);
+    --botao-brilho: color-mix(in srgb, var(--cor-principal) 55%, transparent);
+}
+.botao--contorno {
+    background: none;
+    color: var(--cor-texto-claro);
+    box-shadow: none;
+}
+.botao--pequeno { min-height: 2.5rem; padding: var(--esp-2) var(--esp-4); font-size: var(--fs-pequeno); font-weight: var(--peso-forte); }
+.botao--pequeno::after, .botao--contorno::after { display: none; }
+.botao--largo { width: 100%; }
+@media (max-width: 767px) {
+    .botao:not(.botao--pequeno) { display: flex; width: 100%; justify-content: space-between; text-align: left; }
+    .para-quem .para-quem__fecho { padding-inline: 0; justify-items: stretch; }
+    .para-quem .para-quem__fecho p { padding-inline: var(--esp-3); }
+    .especialista__acoes .botao { flex: 1; width: auto; }
+}
+@keyframes brilho-botao {
+    0%, 55% { transform: translateX(-130%) skewX(-20deg); }
+    100% { transform: translateX(300%) skewX(-20deg); }
+}
+
+.selo-compra {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--esp-2) var(--esp-4);
+    margin-top: var(--esp-4);
+    color: var(--cor-texto-suave);
+    font-size: var(--fs-mini);
+    font-weight: var(--peso-forte);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+.selo-compra span { display: inline-flex; align-items: center; gap: var(--esp-1); }
+.selo-compra svg { width: 1.1em; height: 1.1em; }
+.painel-escuro .selo-compra { color: var(--cor-texto-claro-suave); }
+
+.painel-escuro .titulo-secao em, .hero em { color: var(--cor-principal); }
+
+.tag {
+    display: inline-block;
+    padding: .2em .75em;
+    border-radius: var(--raio-redondo);
+    background: var(--cor-principal);
+    color: var(--cor-sobre-principal);
+    font-size: var(--fs-mini);
+    font-weight: var(--peso-forte);
+    line-height: 1.6;
+}
+.tag--clara { background: color-mix(in srgb, var(--cor-principal) 22%, #FFFFFF); color: var(--cor-principal-escura); text-transform: uppercase; letter-spacing: .04em; }
+.tag--cta { background: var(--cor-cta); color: var(--cor-sobre-cta); }
+
+.titulo-secao { font-size: var(--fs-h2); max-width: 22ch; }
+.titulo-secao strong { font-weight: var(--peso-titulo); }
+.titulo-secao em { font-weight: var(--peso-titulo); color: var(--cor-principal-texto); }
+.subtitulo-secao { margin-top: var(--esp-4); font-size: var(--fs-lead); color: var(--cor-texto-suave); max-width: 60ch; }
+.painel-escuro .subtitulo-secao { color: var(--cor-texto-claro-suave); }
+.chapeu { margin-bottom: var(--esp-3); font-size: var(--fs-corpo); color: var(--cor-texto-creme); }
+.destaque { color: var(--cor-principal); }
+
+.avatares { display: flex; }
+.avatares img {
+    width: 2.25rem;
+    height: 2.25rem;
+    margin-left: -.55rem;
+    border: 2px solid #000;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.avatares img:first-child { margin-left: 0; }
+
+.icone-redondo {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #14504A, #06211F);
+    color: var(--cor-texto-claro);
+    box-shadow: 0 0 18px rgb(0 0 0 / .35);
+}
+.icone-redondo svg { width: 1.35rem; height: 1.35rem; }
+.icone-redondo--destaque { color: var(--cor-principal); }
+
+.card-beneficio {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    gap: var(--esp-2);
+    padding: var(--esp-6) var(--esp-5);
+    border: 1px solid var(--cor-fundo-branco);
+    border-radius: var(--raio);
+    background: linear-gradient(180deg, #FFFFFF, #F4FAF7);
+    text-align: center;
+    box-shadow: var(--sombra-card);
+}
+.card-beneficio::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    width: 30%;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--cor-cta-clara);
+    box-shadow: 0 0 12px var(--cor-cta-brilho);
+    translate: -50% 0;
+}
+.card-beneficio h3 { margin-top: var(--esp-2); font-size: 1.125rem; }
+.card-beneficio p { color: var(--cor-texto-suave); font-size: var(--fs-pequeno); max-width: 30ch; }
+
+.estrelas { display: flex; gap: 2px; color: var(--cor-estrela); }
+.estrelas svg { width: .9rem; height: .9rem; }
+
+.depoimento {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    align-items: center;
+    gap: var(--esp-5);
+    padding: var(--esp-4);
+    border-radius: var(--raio);
+    background: var(--cor-fundo-branco);
+    box-shadow: var(--sombra-card);
+}
+.depoimento .imagem-vazia { aspect-ratio: 3 / 4; }
+.depoimento__nome { margin-top: var(--esp-2); font-size: 1.125rem; font-weight: var(--peso-normal); }
+.depoimento__texto { margin-top: var(--esp-2); color: var(--cor-texto-suave); font-size: var(--fs-pequeno); }
+.depoimento__texto strong { color: var(--cor-texto); }
+
+.card-dado { display: flex; gap: var(--esp-4); align-items: flex-start; }
+.card-dado h3 { font-size: 1.25rem; font-weight: var(--peso-forte); }
+.card-dado p { margin-top: var(--esp-1); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); }
+
+.grafico {
+    padding: var(--esp-5);
+    border-radius: var(--raio-pequeno);
+    background: var(--cor-fundo-branco);
+    color: var(--cor-texto);
+    box-shadow: var(--sombra-escura);
+}
+.grafico__topo { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-3); font-size: var(--fs-pequeno); }
+.grafico__topo strong { font-weight: var(--peso-medio); }
+.grafico__alta { display: inline-flex; align-items: center; gap: var(--esp-1); padding: .15em .6em; border-radius: var(--raio-redondo); background: var(--cor-principal-suave); color: var(--cor-principal-escura); font-size: var(--fs-mini); font-weight: var(--peso-negrito); white-space: nowrap; }
+.grafico svg { display: block; width: 100%; height: auto; margin-top: var(--esp-4); overflow: visible; }
+.grafico__grade { stroke: #E7E7EA; stroke-width: 1; }
+.grafico__area { fill: url(#grafico-degrade); }
+.grafico__linha { fill: none; stroke: var(--cor-principal-escura); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.grafico__ponto { fill: var(--cor-fundo-branco); stroke: var(--cor-principal-escura); stroke-width: 3; }
+.grafico__eixo { display: flex; justify-content: space-between; margin-top: var(--esp-2); color: var(--cor-texto-suave); font-size: var(--fs-mini); }
+.js [data-grafico] .grafico__linha { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset var(--dur-grafico) var(--ease); }
+.js [data-grafico] .grafico__area, .js [data-grafico] .grafico__ponto { opacity: 0; transition: opacity var(--dur-lenta) var(--ease) var(--dur-grafico); }
+.js [data-grafico].desenhou .grafico__linha { stroke-dashoffset: 0; }
+.js [data-grafico].desenhou .grafico__area, .js [data-grafico].desenhou .grafico__ponto { opacity: 1; }
+
+.pilar__numero {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: radial-gradient(circle at 50% 60%, #EFFFF6 0%, var(--cor-principal) 45%, color-mix(in srgb, var(--cor-principal) 40%, #04211B) 100%);
+    color: #04211B;
+    font-weight: var(--peso-titulo);
+    box-shadow: 0 0 0 6px rgb(255 255 255 / .04), 0 0 26px var(--cor-principal);
+    animation: pulso-brilho var(--dur-pulso) ease-in-out infinite;
+}
+.pilar h3 { font-size: 1.375rem; font-weight: var(--peso-normal); }
+.pilar h3 strong { font-weight: var(--peso-titulo); }
+.pilar p { margin-top: var(--esp-2); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); max-width: 32ch; }
+@keyframes pulso-brilho {
+    50% { box-shadow: 0 0 0 10px rgb(255 255 255 / .03), 0 0 40px var(--cor-principal); }
+}
+
+.caixa-marcar {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--esp-4);
+    width: 100%;
+    min-height: 3.5rem;
+    padding: var(--esp-4) var(--esp-3);
+    border: 0;
+    border-bottom: 1px solid var(--cor-fio-quente);
+    background: transparent;
+    color: var(--cor-texto-suave);
+    font-family: var(--fonte-texto);
+    font-size: 1.0625rem;
+    line-height: 1.45;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color var(--dur) var(--ease-saida), color var(--dur) var(--ease-saida);
+}
+.caixa-marcar:hover { background: var(--cor-fundo-quente-hover); color: var(--cor-texto); }
+.caixa-marcar__quadro {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 1.375rem;
+    height: 1.375rem;
+    margin-top: .05rem;
+    border: 1.5px solid var(--cor-borda-quadro);
+    border-radius: var(--raio-quadro);
+    background: var(--cor-fundo-branco);
+    transition: background-color var(--dur) var(--ease-saida), border-color var(--dur) var(--ease-saida);
+}
+.caixa-marcar__quadro svg { width: .85rem; height: .85rem; opacity: 0; transform: scale(.5); transition: opacity var(--dur-rapida) var(--ease-saida), transform var(--dur) var(--ease-saida); }
+.caixa-marcar[aria-pressed="true"] { background: var(--cor-fundo-marcado); color: var(--cor-texto); }
+.caixa-marcar[aria-pressed="true"] .caixa-marcar__quadro { border-color: var(--cor-cta); background: var(--cor-cta); color: var(--cor-sobre-cta); }
+.caixa-marcar[aria-pressed="true"] .caixa-marcar__quadro svg { opacity: 1; transform: none; }
+.caixa-marcar:focus-visible { outline: 2px solid var(--cor-cta-texto); outline-offset: -2px; }
+
+.card-recurso {
+    display: grid;
+    gap: var(--esp-3);
+    padding: var(--esp-4);
+    border: 1px solid var(--cor-linha-escura);
+    border-radius: var(--raio);
+    background: linear-gradient(135deg, #1D1A1C, #0D0B0C);
+    font-size: var(--fs-pequeno);
+    color: var(--cor-texto-creme);
+}
+
+.card-tecnica {
+    position: relative;
+    flex: none;
+    width: min(15rem, 70vw);
+    aspect-ratio: 3 / 4;
+    border-radius: var(--raio);
+    overflow: hidden;
+    scroll-snap-align: start;
+}
+.card-tecnica .imagem-vazia { height: 100%; border-radius: 0; }
+.card-tecnica__nome {
+    position: absolute;
+    inset: auto 0 0;
+    padding: var(--esp-6) var(--esp-4) var(--esp-4);
+    background: linear-gradient(transparent, rgb(0 0 0 / .85));
+    color: var(--cor-texto-claro);
+    font-family: var(--fonte-titulo);
+    font-size: 1.125rem;
+    font-weight: var(--peso-forte);
+    line-height: 1.25;
+}
+.card-tecnica__nome small { display: block; margin-bottom: var(--esp-1); color: var(--cor-principal); font-family: var(--fonte-texto); font-size: var(--fs-mini); font-weight: var(--peso-forte); letter-spacing: .08em; text-transform: uppercase; }
+
+.bloco-comunidade h3 { margin-top: var(--esp-4); font-size: var(--fs-h3); }
+.bloco-comunidade p { margin-top: var(--esp-3); color: var(--cor-texto-suave); max-width: 44ch; }
+
+.card-bonus { display: flex; flex-direction: column; }
+.card-bonus { container-type: inline-size; }
+
+.tema {
+    --tema-cartao: rgb(8 38 35 / .95);
+    --tema-linha: rgb(255 255 255 / .09);
+    --tema-texto: #E9F6F0;
+    --tema-texto-2: #9DBBB2;
+    --tema-erro: #F2555A;
+    position: relative;
+    aspect-ratio: 16 / 11;
+    overflow: hidden;
+    border: 1px solid var(--cor-linha-escura);
+    border-radius: var(--raio);
+    background:
+        radial-gradient(70% 80% at 100% 100%, color-mix(in srgb, var(--cor-principal) 30%, transparent) 0%, transparent 70%),
+        radial-gradient(circle at 1px 1px, rgb(255 255 255 / .07) 1px, transparent 1.6px) 0 0 / 14px 14px,
+        linear-gradient(160deg, var(--cor-principal-funda) 0%, #041614 70%);
+    font-size: clamp(.5rem, 3.2cqw, .8125rem);
+    line-height: 1.3;
+    color: var(--tema-texto);
+}
+.tema p { margin: 0; max-width: none; }
+.tema ul { display: grid; }
+.tema__cartao { border: 1px solid var(--tema-linha); border-radius: .8em; background: var(--tema-cartao); box-shadow: 0 .9em 2em rgb(0 0 0 / .45); }
+.tema__selo {
+    position: absolute; right: 6%; bottom: 6%; z-index: 3;
+    padding: .35em .85em; border: 1px solid color-mix(in srgb, var(--cor-principal) 55%, transparent); border-radius: var(--raio-redondo);
+    background: rgb(4 33 27 / .94); color: var(--cor-principal); font-weight: var(--peso-negrito); white-space: nowrap;
+    box-shadow: 0 0 1.2em color-mix(in srgb, var(--cor-principal) 40%, transparent);
+    opacity: 0; scale: .9; filter: blur(4px);
+    transition: opacity var(--dur) var(--ease), scale 600ms var(--ease), filter var(--dur) var(--ease);
+}
+.tema [class*="anim-"] { transition: opacity var(--dur) var(--ease), translate 600ms var(--ease), scale 600ms var(--ease), filter var(--dur) var(--ease), border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease), background-color var(--dur) var(--ease), color var(--dur) var(--ease); }
+.tema [data-etapa="pronto"] ~ .tema__selo { opacity: 1; scale: 1; filter: none; }
+@keyframes cena-ponto { 0%, 60%, 100% { transform: translateY(0); opacity: .5; } 30% { transform: translateY(-.2em); opacity: 1; } }
+
+.anim-si { position: absolute; inset: 7% 7% 19%; display: grid; align-content: start; gap: .6em; padding: .9em 1em; }
+.anim-si__topo { display: flex; justify-content: space-between; color: var(--tema-texto-2); font-size: .85em; }
+.anim-si__pergunta { font-weight: var(--peso-negrito); }
+.anim-si__opcoes { grid-template-columns: 1fr 1fr; gap: .4em; }
+.anim-si__opcao { padding: .45em .6em; border: 1px solid var(--tema-linha); border-radius: .5em; background: rgb(255 255 255 / .03); }
+.anim-si__barra { height: .4em; border-radius: 9em; background: rgb(255 255 255 / .08); overflow: hidden; }
+.anim-si__barra span { display: block; height: 100%; background: var(--cor-principal); transform-origin: left; scale: .85 1; transition: scale 900ms var(--ease) !important; }
+.anim-si[data-etapa="inicio"] .anim-si__opcao { opacity: 0; translate: 0 .4em; filter: blur(3px); }
+.anim-si:is([data-etapa="inicio"], [data-etapa="escolhe"], [data-etapa="certo"]) .anim-si__barra span { scale: .2 1; }
+.anim-si[data-etapa="escolhe"] .anim-si__opcao--certa { border-color: color-mix(in srgb, var(--cor-principal) 55%, transparent); background: color-mix(in srgb, var(--cor-principal) 10%, transparent); }
+.anim-si:is([data-etapa="certo"], [data-etapa="placar"], [data-etapa="pronto"]) .anim-si__opcao--certa { border-color: var(--cor-principal); background: color-mix(in srgb, var(--cor-principal) 22%, transparent); color: var(--cor-principal); font-weight: var(--peso-negrito); box-shadow: 0 0 1em color-mix(in srgb, var(--cor-principal) 30%, transparent); }
+.anim-si:is([data-etapa="certo"], [data-etapa="placar"], [data-etapa="pronto"]) .anim-si__opcao:not(.anim-si__opcao--certa) { opacity: .4; }
+
+.anim-er { position: absolute; inset: 8% 8% 19%; display: grid; align-content: start; gap: .55em; padding: .9em 1em; }
+.anim-er__titulo { color: var(--tema-texto-2); font-size: .85em; }
+.anim-er__lista { gap: .45em; }
+.anim-er__item { display: flex; align-items: center; gap: .6em; padding: .5em .6em; border: 1px solid color-mix(in srgb, var(--tema-erro) 35%, transparent); border-radius: .5em; background: color-mix(in srgb, var(--tema-erro) 10%, transparent); }
+.anim-er__marca { display: grid; place-items: center; flex: none; width: 1.5em; height: 1.5em; border-radius: 50%; background: var(--tema-erro); color: #fff; font-size: .8em; font-weight: var(--peso-negrito); }
+.anim-er__marca::before { content: "✕"; }
+.anim-er:is([data-etapa="um"], [data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--1,
+.anim-er:is([data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--2,
+.anim-er:is([data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--3 { border-color: color-mix(in srgb, var(--cor-principal) 35%, transparent); background: color-mix(in srgb, var(--cor-principal) 8%, transparent); color: var(--tema-texto-2); text-decoration: line-through; }
+.anim-er:is([data-etapa="um"], [data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--1 .anim-er__marca,
+.anim-er:is([data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--2 .anim-er__marca,
+.anim-er:is([data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--3 .anim-er__marca { background: var(--cor-principal); color: var(--cor-sobre-principal); scale: 1.1; }
+.anim-er:is([data-etapa="um"], [data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--1 .anim-er__marca::before,
+.anim-er:is([data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--2 .anim-er__marca::before,
+.anim-er:is([data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--3 .anim-er__marca::before { content: "✓"; }
+
+.anim-ro { position: absolute; inset: 7% 7% 6%; font-size: .9em; display: grid; grid-template-columns: 100%; grid-template-rows: auto auto auto; align-content: start; gap: .6em; }
+.anim-ro > * { grid-column: 1; }
+.tema .anim-ro__msg { max-width: 78%; padding: .55em .8em; }
+.anim-ro__msg--cliente { grid-row: 1; justify-self: start; border-bottom-left-radius: .2em; }
+.anim-ro__digitando { grid-row: 2; justify-self: end; align-self: start; display: flex; align-items: center; gap: .3em; padding: .75em .9em; }
+.anim-ro__digitando i { display: block; width: .4em; height: .4em; border-radius: 50%; background: var(--tema-texto-2); animation: cena-ponto 1s ease-in-out infinite; }
+.anim-ro__digitando i:nth-child(2) { animation-delay: .15s; }
+.anim-ro__digitando i:nth-child(3) { animation-delay: .3s; }
+.anim-ro__msg--voce { grid-row: 2; justify-self: end; border: 1px solid color-mix(in srgb, var(--cor-principal) 40%, transparent); border-radius: .8em .8em .2em .8em; background: color-mix(in srgb, var(--cor-principal) 15%, var(--tema-cartao)); }
+.anim-ro__perfil { grid-row: 3; justify-self: start; display: flex; align-items: center; gap: .7em; padding: .55em .85em; }
+.anim-ro__perfil span { color: var(--tema-texto-2); }
+.anim-ro__perfil strong { color: var(--cor-principal); }
+.anim-ro[data-etapa="inicio"] .anim-ro__msg--cliente,
+.anim-ro:not([data-etapa="digitando"]) .anim-ro__digitando,
+.anim-ro:not([data-etapa="resposta"]):not([data-etapa="pronto"]) .anim-ro__msg--voce,
+.anim-ro:not([data-etapa="pronto"]) .anim-ro__perfil { opacity: 0; translate: 0 .5em; filter: blur(4px); }
+.anim-ro[data-etapa="pronto"] .anim-ro__perfil { border-color: color-mix(in srgb, var(--cor-principal) 60%, transparent); box-shadow: 0 0 1.4em color-mix(in srgb, var(--cor-principal) 30%, transparent), 0 .9em 2em rgb(0 0 0 / .45); }
+
+.anim-pc { position: absolute; inset: 7% 7% 19%; display: grid; align-content: start; gap: .55em; padding: .9em 1em; }
+.anim-pc__topo { display: flex; justify-content: space-between; color: var(--tema-texto-2); font-size: .85em; }
+.anim-pc__lista { gap: .4em; }
+.anim-pc__lead { display: flex; align-items: center; gap: .6em; padding: .4em .55em; border: 1px solid var(--tema-linha); border-radius: .5em; background: rgb(255 255 255 / .03); }
+.anim-pc__avatar { display: grid; place-items: center; flex: none; width: 1.9em; height: 1.9em; border-radius: 50%; background: color-mix(in srgb, var(--cor-principal) 25%, #123B36); font-size: .8em; font-weight: var(--peso-negrito); }
+.anim-pc__nome { flex: 1; min-width: 0; }
+.anim-pc__nome small { display: block; color: var(--tema-texto-2); font-size: .8em; }
+.anim-pc__status { padding: .15em .6em; border-radius: var(--raio-redondo); background: rgb(255 255 255 / .07); color: var(--tema-texto-2); font-size: .8em; white-space: nowrap; }
+.anim-pc[data-etapa="inicio"] .anim-pc__lead,
+.anim-pc[data-etapa="um"] .anim-pc__lead:not(.anim-pc__lead--1),
+.anim-pc[data-etapa="dois"] .anim-pc__lead--3 { opacity: 0; translate: 0 .5em; filter: blur(4px); }
+.anim-pc[data-etapa="pronto"] .anim-pc__lead--3 { border-color: color-mix(in srgb, var(--cor-principal) 55%, transparent); background: color-mix(in srgb, var(--cor-principal) 10%, transparent); }
+.anim-pc[data-etapa="pronto"] .anim-pc__lead--3 .anim-pc__status { background: var(--cor-principal); color: var(--cor-sobre-principal); font-weight: var(--peso-negrito); }
+.card-bonus .tag { align-self: flex-start; margin-top: var(--esp-4); }
+.card-bonus h3 { margin-top: var(--esp-3); font-size: 1.1875rem; }
+.card-bonus p { margin-top: var(--esp-3); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); }
+.card-bonus__valor { margin-top: auto; padding-top: var(--esp-5); }
+.card-bonus__valor > div { padding-block: var(--esp-3); border-block: 1px solid var(--cor-linha-escura); }
+
+.preco-riscado { position: relative; display: inline-block; padding: 0 .2em; color: var(--cor-texto-creme); font-size: 1.25rem; }
+.preco-riscado::after { content: ""; position: absolute; left: 0; right: 0; top: 52%; height: 2px; background: #E5484D; rotate: -6deg; }
+
+.caixa-preco {
+    padding: var(--esp-6) var(--esp-5);
+    border: 1px solid var(--cor-linha-escura);
+    border-radius: var(--raio-grande);
+    background: linear-gradient(180deg, #0F3A36, #082724);
+    text-align: center;
+    box-shadow: var(--sombra-escura);
+}
+.caixa-preco .marca { justify-content: center; }
+.caixa-preco__chamada { position: relative; margin-block: var(--esp-5); }
+.caixa-preco__chamada::before { content: ""; position: absolute; inset: 50% 0 auto; height: 1px; background: var(--cor-linha-escura); }
+.caixa-preco__chamada span { position: relative; display: inline-block; padding: var(--esp-1) var(--esp-4); border: 1px solid var(--cor-linha-escura); border-radius: var(--raio-redondo); background: #0A2D2A; font-size: var(--fs-pequeno); font-weight: var(--peso-forte); }
+.caixa-preco__valor { display: flex; justify-content: center; align-items: baseline; gap: var(--esp-2); font-size: var(--fs-lead); white-space: nowrap; }
+.caixa-preco__valor strong { font-family: var(--fonte-titulo); font-size: var(--fs-preco); line-height: 1; font-weight: var(--peso-titulo); letter-spacing: -.03em; }
+.caixa-preco__avista { margin-top: var(--esp-3); color: var(--cor-texto-claro-suave); }
+.caixa-preco .botao { margin-top: var(--esp-6); }
+.caixa-preco .selo-compra { padding-top: var(--esp-4); border-top: 1px solid var(--cor-linha-escura); }
+
+.lista-oferta { display: grid; gap: var(--esp-3); }
+.lista-oferta li { display: flex; gap: var(--esp-3); font-size: var(--fs-corpo); }
+.lista-oferta svg { flex: none; width: 1.15rem; height: 1.15rem; margin-top: .2rem; color: var(--cor-principal); }
+
+.card-contato {
+    display: block;
+    padding: var(--esp-5) var(--esp-6);
+    border: 1px solid color-mix(in srgb, var(--cor-principal) 25%, transparent);
+    border-radius: var(--raio);
+    background: linear-gradient(135deg, #1D1A1C, #0D0B0C);
+    text-decoration: none;
+    transition: border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
+}
+.card-contato:hover { border-color: var(--cor-principal); transform: translateY(-2px); }
+.card-contato:focus-visible { outline: 2px solid var(--cor-principal); outline-offset: 3px; }
+.card-contato { display: flex; align-items: center; gap: var(--esp-5); }
+.card-contato__icone { display: grid; place-items: center; flex: none; width: 3.25rem; height: 3.25rem; border-radius: 50%; background: var(--cor-principal); color: var(--cor-sobre-principal); transition: transform var(--dur) var(--ease-saida); }
+.card-contato__icone svg { width: 1.5rem; height: 1.5rem; }
+.card-contato:hover .card-contato__icone { transform: scale(1.06); }
+.card-contato__texto { min-width: 0; }
+.card-contato strong { display: block; font-family: var(--fonte-titulo); font-size: var(--fs-h3); font-weight: var(--peso-forte); }
+.card-contato__texto > span { display: block; margin-top: var(--esp-1); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); overflow-wrap: anywhere; }
+
+.faq { border-bottom: 1px solid var(--cor-linha-escura); }
+.faq summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--esp-4);
+    min-height: 3.5rem;
+    padding-block: var(--esp-4);
+    font-weight: var(--peso-forte);
+    cursor: pointer;
+    list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; color: var(--cor-principal); font-size: 1.5rem; font-weight: var(--peso-normal); line-height: 1; transition: transform var(--dur) var(--ease); }
+.faq[open] summary::after { transform: rotate(45deg); }
+.faq summary:focus-visible { outline: 2px solid var(--cor-principal); outline-offset: 2px; }
+.faq__resposta { display: grid; gap: var(--esp-3); padding-bottom: var(--esp-5); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); }
+
+.faixa-rolante { display: flex; width: max-content; }
+.faixa-rolante__grupo { display: flex; flex: none; gap: var(--esp-7); padding-right: var(--esp-7); }
+.faixa-rolante__item { display: inline-flex; align-items: center; gap: var(--esp-3); font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem); font-weight: var(--peso-forte); white-space: nowrap; }
+.faixa-rolante__item svg { width: 1.3em; height: 1.3em; }
+.js .faixa-rolante[data-rolante] { animation: rolar var(--dur-faixa) linear infinite; }
+.js .faixa-rolante[data-rolante="direita"] { animation-direction: reverse; }
+@keyframes rolar { to { transform: translateX(-50%); } }
+
+.texto-circulo { width: 100%; height: auto; overflow: visible; animation: giro var(--dur-giro) linear infinite; }
+.texto-circulo text { font-family: var(--fonte-texto); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+@keyframes giro { to { rotate: 360deg; } }
+
+.imagem-vazia {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    padding: var(--esp-4);
+    border-radius: var(--raio);
+    background: repeating-linear-gradient(135deg, #E6E8EE 0 12px, #DEE1E8 12px 24px);
+    color: var(--cor-texto-suave);
+    font-size: var(--fs-mini);
+    font-weight: var(--peso-forte);
+    letter-spacing: .06em;
+    text-align: center;
+    text-transform: uppercase;
+}
+.imagem-vazia--escura { background: repeating-linear-gradient(135deg, #2A2A2F 0 12px, #25252A 12px 24px); color: var(--cor-texto-claro-suave); }
+
+.bolha-whatsapp {
+    position: fixed;
+    right: var(--esp-4);
+    bottom: var(--esp-4);
+    z-index: 40;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--esp-2);
+    padding: var(--esp-2) var(--esp-4) var(--esp-2) var(--esp-2);
+    border-radius: var(--raio-redondo);
+    background: var(--cor-fundo-branco);
+    color: var(--cor-texto);
+    font-size: var(--fs-pequeno);
+    line-height: 1.2;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgb(0 0 0 / .25);
+    transition: transform var(--dur) var(--ease);
+}
+.bolha-whatsapp:hover { transform: translateY(-2px); }
+
+.js .bolha-whatsapp { opacity: 0; visibility: hidden; translate: 0 1rem; transition: opacity var(--dur) var(--ease-saida), translate var(--dur-lenta) var(--ease-saida), visibility 0s linear var(--dur), transform var(--dur) var(--ease); }
+.js .bolha-whatsapp.visivel { opacity: 1; visibility: visible; translate: 0 0; transition: opacity var(--dur) var(--ease-saida), translate var(--dur-lenta) var(--ease-saida), visibility 0s, transform var(--dur) var(--ease); }
+.bolha-whatsapp__icone { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: #25D366; color: #fff; }
+.bolha-whatsapp__icone svg { width: 1.4rem; height: 1.4rem; }
+.bolha-whatsapp strong { color: #128C4A; }
+.bolha-whatsapp small { display: flex; align-items: center; gap: 4px; color: var(--cor-texto-suave); font-size: var(--fs-mini); }
+.bolha-whatsapp small::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #25D366; }
+
+.cabecalho {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 30;
+    color: var(--cor-texto-claro);
+    transition: background var(--dur) var(--ease), backdrop-filter var(--dur) var(--ease);
+}
+.cabecalho.esta-rolado { background: rgb(6 33 31 / .9); backdrop-filter: blur(12px); }
+.cabecalho__linha { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-4); min-height: var(--cabecalho-altura); }
+.cabecalho__acoes { display: flex; align-items: center; gap: var(--esp-2); }
+.cabecalho__acoes .botao--contorno { padding-inline: var(--esp-2); }
+.cabecalho .marca__nome, .cabecalho .botao { white-space: nowrap; }
+@media (max-width: 400px) {
+    .cabecalho .marca__simbolo { width: 1.75rem; height: 1.75rem; }
+    .cabecalho .marca__nome { font-size: 1rem; }
+    .cabecalho__acoes .botao--claro { padding-inline: var(--esp-3); }
+}
+
+.hero { position: relative; background: #041917; color: var(--cor-texto-claro); overflow: clip; }
+
+.hero[data-hero-desfoque] {
+    filter: blur(calc(var(--hero-progresso, 0) * var(--hero-desfoque-max)));
+    will-change: filter;
+}
+.hero__imagem { position: relative; }
+.hero__imagem img { width: 100%; aspect-ratio: 860 / 732; object-fit: cover; object-position: center top; }
+.hero__imagem::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(transparent, #000); }
+.hero__conteudo { position: relative; z-index: 1; margin-top: -4.5rem; padding-bottom: var(--secao-y); }
+.hero__chapeu { font-size: var(--fs-corpo); color: var(--cor-texto-creme); }
+.hero__titulo { margin-top: var(--esp-4); font-size: var(--fs-h1); max-width: 14ch; }
+.hero__titulo strong { font-weight: var(--peso-titulo); }
+.hero__titulo em { font-weight: var(--peso-titulo); }
+.hero__subtitulo { margin-top: var(--esp-5); font-size: var(--fs-lead); color: var(--cor-texto-creme); max-width: 28ch; }
+.hero__subtitulo strong { color: var(--cor-texto-claro); }
+.hero .botao { margin-top: var(--esp-6); }
+.hero__prova { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-3); margin-top: var(--esp-6); font-size: var(--fs-pequeno); line-height: 1.3; }
+.hero__prova strong { color: var(--cor-principal); }
+
+.beneficios { position: relative; padding-block: var(--esp-7) var(--esp-6); }
+.beneficios__grade { display: grid; gap: var(--esp-4); }
+
+.depoimentos__divisa { display: flex; align-items: center; gap: var(--esp-4); max-width: var(--container); margin: 0 auto var(--esp-7); color: var(--cor-estrela); }
+.depoimentos__divisa::before, .depoimentos__divisa::after { content: ""; flex: 1; height: 1px; background: var(--cor-linha-clara); }
+.depoimentos__grade { display: grid; gap: var(--esp-4); margin-top: var(--esp-7); }
+
+.mercado__fonte { margin-top: var(--esp-5); color: var(--cor-texto-claro-suave); font-size: var(--fs-mini); opacity: .7; }
+.mercado__painel {
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    display: grid;
+    gap: var(--esp-6);
+    margin-top: var(--esp-6);
+    padding: var(--esp-6) var(--esp-5);
+    border: 1px solid var(--cor-linha-escura);
+    border-radius: var(--raio);
+    background: linear-gradient(135deg, rgb(255 255 255 / .05), rgb(255 255 255 / .01));
+}
+.mercado__painel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("../img/textura-padrao.svg") center / 140px repeat;
+    opacity: .05;
+}
+.mercado__dados { display: grid; gap: var(--esp-6); }
+
+.pilares__palco { display: grid; gap: var(--esp-6); justify-items: center; margin-top: var(--esp-7); }
+.pilares__circulo {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: min(20rem, 80vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, color-mix(in srgb, var(--cor-principal) 25%, #0A2B27) 0%, #0A2B27 62%, #061B19 63%, #061B19 74%, transparent 75%);
+    box-shadow: 0 0 0 1px rgb(255 255 255 / .04), 0 0 80px color-mix(in srgb, var(--cor-principal) 15%, transparent);
+}
+.pilares__circulo::before {
+    content: "";
+    position: absolute;
+    inset: -8%;
+    border: 1px solid color-mix(in srgb, var(--cor-principal) 18%, transparent);
+    border-radius: 50%;
+}
+.pilares__letras {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    font-family: var(--fonte-titulo);
+    font-size: var(--fs-letras);
+    font-weight: var(--peso-titulo);
+    letter-spacing: .02em;
+    line-height: 1;
+}
+.pilares__letras span {
+    display: inline-block;
+    background: linear-gradient(180deg, #EFFFF6 0%, var(--cor-principal) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 18px color-mix(in srgb, var(--cor-principal) 35%, transparent));
+}
+
+.js .pilares__letras span {
+    opacity: 0;
+    transform: translateY(.35em) scale(.85);
+    filter: blur(8px);
+    transition: opacity var(--dur-lenta) var(--ease-saida), transform var(--dur-lenta) var(--ease-saida), filter var(--dur-lenta) var(--ease-saida);
+    transition-delay: calc(300ms + var(--i, 0) * 140ms);
+}
+.js .pilares__circulo.apareceu .pilares__letras span {
+    opacity: 1;
+    transform: none;
+    filter: drop-shadow(0 0 18px color-mix(in srgb, var(--cor-principal) 35%, transparent));
+    animation: letra-acende var(--dur-onda) ease-in-out calc(1.4s + var(--i, 0) * 260ms) infinite;
+}
+@keyframes letra-acende {
+    0%, 70%, 100% { filter: drop-shadow(0 0 18px color-mix(in srgb, var(--cor-principal) 35%, transparent)); transform: none; }
+    35% { filter: drop-shadow(0 0 32px color-mix(in srgb, var(--cor-principal) 80%, transparent)) brightness(1.15); transform: translateY(-4%); }
+}
+.pilares__orbita {
+    position: absolute;
+    inset: -8%;
+    border-radius: 50%;
+    animation: giro var(--dur-orbita) linear infinite;
+    pointer-events: none;
+}
+.pilares__orbita::before, .pilares__orbita::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: var(--cor-principal);
+}
+.pilares__orbita::before { top: -4px; left: calc(50% - 4px); width: 8px; height: 8px; box-shadow: 0 0 14px 3px color-mix(in srgb, var(--cor-principal) 70%, transparent); }
+.pilares__orbita::after { bottom: -2.5px; left: calc(50% - 2.5px); width: 5px; height: 5px; opacity: .6; box-shadow: 0 0 10px 2px color-mix(in srgb, var(--cor-principal) 50%, transparent); }
+.pilares__lista { display: grid; gap: var(--esp-6); width: 100%; }
+.pilar { display: grid; justify-items: center; gap: var(--esp-2); text-align: center; }
+.pilar p { margin-inline: auto; }
+
+.para-quem__grade { display: grid; gap: var(--esp-7); }
+.para-quem__intro { display: grid; gap: var(--esp-7); align-content: start; }
+.para-quem__placar { display: grid; gap: var(--esp-3); max-width: 20rem; }
+.para-quem__contagem { display: flex; align-items: baseline; gap: var(--esp-2); color: var(--cor-texto-suave); font-size: var(--fs-pequeno); }
+.para-quem__contagem strong { font-family: var(--fonte-titulo); font-size: var(--fs-h2); font-weight: var(--peso-titulo); line-height: 1; color: var(--cor-texto); font-variant-numeric: tabular-nums; }
+.para-quem__barra { display: flex; gap: var(--esp-1); }
+.para-quem__barra span { position: relative; flex: 1; height: 6px; border-radius: var(--raio-redondo); background: var(--cor-fio-quente); overflow: hidden; }
+.para-quem__barra span::after { content: ""; position: absolute; inset: 0; background: var(--cor-cta); transform: scaleX(0); transform-origin: left; transition: transform var(--dur-lenta) var(--ease-saida); }
+.para-quem__barra span.cheio::after { transform: scaleX(1); }
+.para-quem__dica { padding-inline: var(--esp-3); color: var(--cor-texto-suave); font-size: var(--fs-mini); font-weight: var(--peso-forte); letter-spacing: .08em; text-transform: uppercase; }
+.para-quem__lista { display: grid; margin-top: var(--esp-3); border-top: 1px solid var(--cor-fio-quente); }
+.para-quem__fecho { display: grid; gap: var(--esp-5); justify-items: start; margin-top: var(--esp-6); padding-inline: var(--esp-3); }
+.para-quem__fecho p { max-width: 48ch; color: var(--cor-texto-suave); }
+.para-quem__fecho strong { color: var(--cor-texto); background: linear-gradient(transparent 62%, var(--cor-marca-texto) 62%) no-repeat 0 0 / 0% 100%; transition: background-size var(--dur-lenta) var(--ease-saida); }
+.para-quem.tem-marcado .para-quem__fecho strong { background-size: 100% 100%; }
+
+.curso__mockup { width: min(100%, 54rem); margin: 0 auto; }
+.curso__rodape { display: grid; gap: var(--esp-6); margin-top: var(--esp-6); }
+.curso__rodape .titulo-secao { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem); }
+.curso__recursos { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: var(--esp-3); }
+
+.tecnicas { border-top: 1px solid var(--cor-linha-escura); }
+.tecnicas__topo { display: grid; gap: var(--esp-5); }
+.tecnicas__texto { color: var(--cor-texto-claro-suave); max-width: 40ch; }
+.tecnicas__texto strong { color: var(--cor-texto-creme); }
+.tecnicas__setas { display: flex; gap: var(--esp-2); }
+.tecnicas__seta { display: grid; place-items: center; width: 3rem; height: 3rem; border: 1px solid var(--cor-linha-escura); border-radius: 50%; background: #0C2F2C; color: var(--cor-texto-claro); cursor: pointer; transition: background var(--dur) var(--ease); }
+.tecnicas__seta:hover { background: #14504A; }
+.tecnicas__seta:focus-visible { outline: 2px solid var(--cor-principal); outline-offset: 2px; }
+.tecnicas__seta svg { width: 1.1rem; height: 1.1rem; }
+.tecnicas__trilho {
+    display: flex;
+    gap: var(--esp-4);
+    margin-top: var(--esp-6);
+    margin-right: calc((100% - 100vw) / 2);
+    padding-bottom: var(--esp-3);
+    padding-right: var(--gutter);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+}
+.tecnicas__trilho::-webkit-scrollbar { display: none; }
+.tecnicas__cta { margin-top: var(--esp-7); text-align: center; }
+
+@media (max-width: 767px) {
+    .tecnicas__rolagem.ativo { height: var(--rolagem-altura, auto); }
+    .tecnicas__rolagem.ativo .tecnicas__fixo { position: sticky; top: var(--cabecalho-altura); display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; min-height: calc(100svh - var(--cabecalho-altura)); padding-block: var(--esp-5); }
+    .tecnicas__rolagem.ativo .tecnicas__setas { display: none; }
+    .tecnicas__rolagem.ativo .tecnicas__trilho { overflow: visible; scroll-snap-type: none; transform: translate3d(var(--rolagem-x, 0px), 0, 0); will-change: transform; }
+}
+
+.comunidade__grade { display: grid; gap: var(--esp-7); margin-top: var(--esp-7); }
+.comunidade__item { display: grid; gap: var(--esp-5); align-items: center; }
+.comunidade__item .imagem-vazia { aspect-ratio: 4 / 3; }
+.comunidade__cta { margin-top: var(--esp-7); padding-top: var(--esp-7); border-top: 1px solid var(--cor-linha-clara); text-align: center; }
+.comunidade__garantia { margin-top: var(--esp-3); color: var(--cor-texto-suave); font-size: var(--fs-mini); font-weight: var(--peso-forte); letter-spacing: .08em; text-transform: uppercase; }
+
+.provas { padding-top: 0; }
+.provas__grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: var(--esp-4); margin-top: var(--esp-7); }
+.provas__grade .imagem-vazia { aspect-ratio: 9 / 14; }
+.provas__cta { margin-top: var(--esp-7); text-align: center; }
+
+.bonus__grade { display: grid; gap: var(--esp-7) var(--esp-6); margin-top: var(--esp-7); }
+
+.faixa-bonus { display: grid; gap: var(--esp-4); padding-block: var(--esp-7); border-bottom: 1px solid var(--cor-linha-escura); background: #041917; color: var(--cor-texto-claro); overflow: clip; }
+.faixa-bonus .faixa-rolante:first-child { opacity: .25; filter: blur(2px); }
+
+.oferta { border-top: 1px solid var(--cor-linha-escura); }
+.oferta__grade { display: grid; gap: var(--esp-7); align-items: center; }
+.oferta__chamada .titulo-secao { font-weight: var(--peso-titulo); }
+.oferta__chamada p { margin-top: var(--esp-4); color: var(--cor-texto-claro-suave); max-width: 34ch; }
+
+.garantia { position: relative; isolation: isolate; border-top: 1px solid color-mix(in srgb, var(--cor-principal) 60%, transparent); }
+.garantia::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("../img/textura-padrao.svg") center / 180px repeat;
+    opacity: .04;
+    pointer-events: none;
+}
+.garantia__selo { position: relative; width: 10rem; aspect-ratio: 1; margin: 0 auto var(--esp-6); }
+.garantia__selo .texto-circulo { position: absolute; inset: 0; color: var(--cor-texto-creme); }
+.garantia__selo-miolo { position: absolute; inset: 22%; display: grid; place-content: center; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #EFFFF6, var(--cor-principal) 60%, color-mix(in srgb, var(--cor-principal) 50%, #04211B)); color: #04211B; text-align: center; line-height: 1; box-shadow: 0 0 40px color-mix(in srgb, var(--cor-principal) 40%, transparent); }
+.garantia__selo-miolo strong { font-size: 2.5rem; font-weight: var(--peso-titulo); }
+.garantia__selo-miolo span { font-size: var(--fs-mini); font-weight: var(--peso-forte); text-transform: uppercase; letter-spacing: .1em; }
+.garantia p { margin-top: var(--esp-5); color: var(--cor-texto-creme); max-width: 56ch; }
+.garantia__email { color: var(--cor-principal); overflow-wrap: anywhere; }
+
+.especialista__grade { display: grid; gap: var(--esp-7); align-items: center; }
+.especialista__chapeu { font-size: var(--fs-lead); color: var(--cor-texto-suave); }
+.especialista__nome { margin-top: var(--esp-1); font-size: var(--fs-h2); font-weight: var(--peso-titulo); }
+.especialista__texto { display: grid; gap: var(--esp-4); margin-top: var(--esp-5); color: var(--cor-texto-suave); }
+.especialista__texto strong { color: var(--cor-texto); }
+.especialista__acoes { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-4); margin-top: var(--esp-6); }
+.especialista__rede { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: var(--cor-texto); color: var(--cor-texto-claro); transition: background var(--dur) var(--ease); }
+.especialista__rede:hover { background: var(--cor-principal-escura); }
+.especialista__rede svg { width: 1.3rem; height: 1.3rem; }
+.especialista__foto img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--raio); }
+
+.faq-secao__grade { display: grid; gap: var(--esp-7); }
+.faq-secao__contatos { display: grid; gap: var(--esp-4); margin-top: var(--esp-6); }
+.faq-secao .titulo-secao { font-weight: var(--peso-titulo); }
+
+.rodape { padding-block: var(--esp-7); text-align: center; color: var(--cor-texto-suave); font-size: var(--fs-pequeno); }
+.rodape .marca { color: var(--cor-texto); }
+.rodape__linha { display: grid; justify-items: center; gap: var(--esp-4); }
+.rodape__aviso { max-width: 60ch; font-size: var(--fs-mini); opacity: .8; }
+.rodape__redes { display: flex; gap: var(--esp-3); }
+.rodape__redes a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--cor-texto); color: var(--cor-texto-claro); }
+.rodape__redes svg { width: 1.2rem; height: 1.2rem; }
+
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.js [data-entrada] { opacity: 0; transform: translateY(var(--desloca)); filter: blur(6px); transition: opacity var(--dur-lenta) var(--ease), transform var(--dur-lenta) var(--ease), filter var(--dur-lenta) var(--ease); transition-delay: var(--atraso, 0ms); }
+.js [data-entrada="esquerda"] { transform: translateX(calc(var(--desloca) * -1)); }
+.js [data-entrada="direita"] { transform: translateX(var(--desloca)); }
+.js [data-entrada].apareceu { opacity: 1; transform: none; filter: none; }
+
+@media (max-width: 767px) {
+    .hero__conteudo { margin-top: -6.5rem; }
+}
+
+@media (min-width: 768px) {
+    .beneficios__grade { grid-template-columns: repeat(3, 1fr); }
+    .depoimentos__grade { grid-template-columns: repeat(2, 1fr); }
+    .depoimento { grid-template-columns: 8.5rem 1fr; }
+    .mercado__painel { grid-template-columns: 1fr 1.1fr; align-items: center; padding: var(--esp-7) var(--esp-6); }
+    .para-quem__grade { grid-template-columns: 1fr 1fr; align-items: start; }
+    .para-quem__intro { position: sticky; top: calc(var(--cabecalho-altura) + var(--esp-6)); }
+    .para-quem__grade { column-gap: var(--esp-9); }
+    .para-quem .titulo-secao { max-width: 16ch; }
+    .curso__rodape { grid-template-columns: 0.8fr 1.2fr; align-items: center; }
+    .tecnicas__topo { grid-template-columns: 1.4fr 1fr; align-items: start; }
+    .comunidade__item { grid-template-columns: 1fr 1fr; gap: var(--esp-7); }
+    .comunidade__item--invertido .imagem-vazia { order: 2; }
+    .bonus__grade { grid-template-columns: repeat(2, 1fr); }
+    .especialista__grade { grid-template-columns: 1fr 1fr; }
+    .faq-secao__grade { grid-template-columns: 1fr 1fr; align-items: start; }
+}
+
+@media (min-width: 1024px) {
+    .hero { display: flex; align-items: center; min-height: clamp(36rem, 46vw, 50rem); background: linear-gradient(90deg, #041917 0%, rgb(4 25 23 / .78) 36%, transparent 62%), #041917 url("../img/hero-fundo.webp") 50% center / cover no-repeat; }
+    .hero__imagem { display: none; }
+    .hero__conteudo { margin-top: 0; padding-block: calc(var(--cabecalho-altura) + var(--esp-7)) var(--esp-9); }
+    .hero__titulo { max-width: 13ch; }
+    .beneficios { padding-top: 0; }
+    .beneficios__grade { margin-top: -4rem; }
+    .pilares__palco { grid-template-columns: 1fr auto 1fr; grid-template-rows: auto auto; align-items: center; column-gap: var(--esp-7); }
+
+    .pilares__palco { --circulo-pilares: 22rem; --anel-afastamento: calc(var(--circulo-pilares) * .08); --numero-metade: 1.375rem; }
+    .pilares__circulo { grid-column: 2; grid-row: 1; width: var(--circulo-pilares); }
+    .pilares__lista { display: contents; }
+
+    .pilar--1, .pilar--2 { column-gap: var(--esp-5); row-gap: var(--esp-2); align-items: center; }
+    .pilar--1 { grid-column: 1; grid-row: 1; grid-template-columns: 1fr auto; grid-template-areas: "titulo numero" "texto numero"; justify-self: end; justify-items: end; text-align: right; }
+    .pilar--2 { grid-column: 3; grid-row: 1; grid-template-columns: auto 1fr; grid-template-areas: "numero titulo" "numero texto"; justify-self: start; justify-items: start; text-align: left; }
+    .pilar--1 .pilar__numero, .pilar--2 .pilar__numero { grid-area: numero; align-self: center; }
+    .pilar--1 h3, .pilar--2 h3 { grid-area: titulo; align-self: end; }
+    .pilar--1 p, .pilar--2 p { grid-area: texto; align-self: start; margin-top: 0; }
+    .pilar--1 p { margin-inline: auto 0; }
+    .pilar--2 p { margin-inline: 0 auto; }
+    .pilar--1 .pilar__numero { margin-right: calc((var(--esp-7) - var(--anel-afastamento) + var(--numero-metade)) * -1); }
+    .pilar--2 .pilar__numero { margin-left: calc((var(--esp-7) - var(--anel-afastamento) + var(--numero-metade)) * -1); }
+    .pilar--3 { grid-column: 2; grid-row: 2; margin-top: calc(var(--anel-afastamento) - var(--numero-metade) - var(--esp-6)); }
+    .oferta__grade { grid-template-columns: 0.9fr 1.1fr 0.9fr; }
+    .faq-secao__grade { column-gap: var(--esp-9); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .js [data-entrada] { opacity: 1; transform: none; filter: none; }
+    .js [data-grafico] .grafico__linha { stroke-dashoffset: 0; }
+    .js [data-grafico] .grafico__area, .js [data-grafico] .grafico__ponto { opacity: 1; }
+}
+
+.falta { padding: .05em .4em; border-radius: .3em; background: #FFE27A; color: #3A2C00; font-weight: var(--peso-forte); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.falta-bloco { display: block; margin-top: var(--esp-3); font-size: var(--fs-pequeno); }
+.botao, .tecnicas__seta, .amostra__play { touch-action: manipulation; }
+
+.faixa-topo { background: var(--cor-principal); color: var(--cor-sobre-principal); font-size: var(--fs-pequeno); font-weight: var(--peso-forte); text-align: center; }
+.faixa-topo p { padding-block: .55rem; line-height: 1.35; text-wrap: balance; }
+.faixa-topo span { white-space: nowrap; }
+.cabecalho { position: sticky; inset: 0 auto auto; width: 100%; margin-bottom: calc(var(--cabecalho-altura) * -1); }
+.marca__nome small { display: block; margin-top: .25rem; font-family: var(--fonte-texto); font-size: .75rem; font-weight: var(--peso-medio); letter-spacing: 0; opacity: .85; }
+
+.hero__conteudo { margin-top: 0; padding-top: calc(var(--cabecalho-altura) + var(--esp-4)); padding-bottom: 0; }
+.hero__titulo { max-width: 18ch; margin-top: 0; }
+.hero__subtitulo { max-width: 42ch; font-size: clamp(1.0625rem, 1rem + .2vw, 1.1875rem); }
+.hero__notas { margin-top: var(--esp-4); color: var(--cor-texto-creme); font-size: var(--fs-pequeno); }
+.hero__palco { position: relative; display: grid; place-items: center; padding-block: var(--esp-6) var(--esp-7); background: url("../img/hero-fundo-celular.webp") center / cover no-repeat; }
+.celular { width: min(17rem, 74vw); padding: .6rem; border: 1px solid rgb(255 255 255 / .16); border-radius: 2.4rem; background: #020D0C; box-shadow: 0 30px 70px rgb(0 0 0 / .55), 0 0 90px color-mix(in srgb, var(--cor-principal) 20%, transparent); }
+.celular__tela { display: grid; gap: .9rem; padding: 1.2rem 1rem 1.1rem; border-radius: 1.9rem; background: linear-gradient(180deg, #0F4A43, #06211F 62%); color: var(--cor-texto-claro); font-size: .8125rem; line-height: 1.35; }
+.celular__capa { display: flex; align-items: flex-end; justify-content: center; gap: .3rem; height: 9.5rem; padding: 1.4rem 1rem; border-radius: 1rem; background: radial-gradient(90% 90% at 50% 100%, color-mix(in srgb, var(--cor-principal) 55%, #06211F), #0A312D 75%); }
+.celular__capa i { flex: 1; max-width: .5rem; height: 100%; border-radius: 1rem; background: #E9FFF4; transform-origin: bottom; transform: scaleY(var(--a, .5)); animation: barra-som 1.5s ease-in-out infinite alternate; animation-delay: var(--d, 0s); }
+@keyframes barra-som { to { transform: scaleY(var(--b, .9)); } }
+.celular__faixa strong { display: block; font-family: var(--fonte-titulo); font-size: 1.0625rem; }
+.celular__faixa span { color: var(--cor-texto-claro-suave); }
+.celular__tempo { height: .25rem; border-radius: 1rem; background: rgb(255 255 255 / .16); overflow: hidden; }
+.celular__tempo i { display: block; width: 42%; height: 100%; border-radius: inherit; background: var(--cor-principal); }
+.celular__controles { display: flex; align-items: center; justify-content: center; gap: 1.4rem; }
+.celular__controles svg { width: 1.3rem; height: 1.3rem; }
+.celular__controles b { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: var(--cor-principal); color: var(--cor-sobre-principal); }
+.celular__fila { display: grid; gap: .4rem; }
+.celular__fila li { display: flex; align-items: center; gap: .6rem; padding: .5rem .65rem; border-radius: .7rem; background: rgb(255 255 255 / .06); }
+.celular__fila svg { flex: none; width: .9rem; height: .9rem; color: var(--cor-principal); }
+
+.beneficios { padding-block: var(--secao-y); }
+.amostras__grade { display: grid; gap: var(--esp-4); margin-top: var(--esp-6); }
+.amostra { justify-items: start; text-align: left; grid-template-columns: auto 1fr; align-items: center; gap: var(--esp-2) var(--esp-4); padding: var(--esp-5); }
+.amostra h3 { margin: 0; }
+.amostra p { max-width: none; margin-top: var(--esp-2); }
+.amostra__play { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; padding: 0; border: 0; border-radius: 50%; background: var(--cor-fundo-escuro); color: var(--cor-principal); cursor: pointer; transition: transform var(--dur-rapida) var(--ease); }
+.amostra__play:hover { transform: scale(1.05); }
+.amostra__play:focus-visible { outline: 3px solid var(--cor-principal-texto); outline-offset: 3px; }
+.amostra__play:disabled { opacity: .55; cursor: not-allowed; transform: none; }
+.amostra__play svg { width: 1.5rem; height: 1.5rem; }
+.amostra__play .i-pausa, .amostra.tocando .i-play { display: none; }
+.amostra.tocando .i-pausa { display: block; }
+.amostra__tempo { grid-column: 1 / -1; width: 100%; height: .3rem; margin-top: var(--esp-3); border-radius: 1rem; background: var(--cor-linha-clara); overflow: hidden; }
+.amostra__tempo i { display: block; width: 100%; height: 100%; background: var(--cor-principal-texto); transform: scaleX(var(--tocado, 0)); transform-origin: left; }
+.amostras__fecho { margin-top: var(--esp-6); font-size: var(--fs-lead); }
+
+.problema__texto { display: grid; gap: var(--esp-4); color: var(--cor-texto-creme); font-size: 1.0625rem; }
+.problema__texto strong { color: var(--cor-principal); }
+.problema__lista { display: grid; gap: .45rem; font-weight: var(--peso-forte); font-size: var(--fs-pequeno); }
+.problema__lista li { display: flex; align-items: center; gap: .7rem; padding: .55rem .8rem; border: 1px solid var(--cor-linha-escura); border-radius: .6rem; background: rgb(255 255 255 / .05); opacity: var(--o, 1); filter: blur(var(--f, 0)); }
+.problema__lista li::before { content: ""; flex: none; width: .55rem; height: .55rem; border-radius: 50%; background: var(--cor-principal); }
+
+.solucao__texto { display: grid; gap: var(--esp-3); max-width: 58ch; margin-top: var(--esp-4); color: var(--cor-texto-creme); font-size: var(--fs-lead); }
+.pilares__som { position: relative; z-index: 1; display: flex; align-items: center; gap: .5rem; height: 6.5rem; }
+.pilares__som i { width: .6rem; height: 100%; border-radius: 1rem; background: linear-gradient(180deg, #EFFFF6, var(--cor-principal)); transform: scaleY(var(--a, .5)); animation: barra-som 1.3s ease-in-out infinite alternate; animation-delay: var(--d, 0s); }
+.pilar p { font-size: var(--fs-corpo); color: var(--cor-texto-creme); }
+.solucao__fecho { display: grid; justify-items: center; gap: var(--esp-5); margin-top: var(--esp-7); text-align: center; font-size: var(--fs-lead); }
+
+.numeros__grade { display: grid; gap: var(--esp-4); margin-top: var(--esp-6); }
+.numero { justify-items: start; text-align: left; }
+.numero b { font-family: var(--fonte-titulo); font-size: 3rem; font-weight: var(--peso-titulo); line-height: 1; letter-spacing: -.03em; color: var(--cor-principal-texto); }
+.numero p { max-width: none; color: var(--cor-texto); font-size: var(--fs-corpo); }
+.numeros__alerta { margin-top: var(--esp-6); font-family: var(--fonte-titulo); font-size: var(--fs-h3); line-height: 1.35; max-width: 34ch; }
+.numeros__peso { display: grid; gap: var(--esp-5); margin-top: var(--esp-6); padding: var(--esp-6) var(--esp-5); border-radius: var(--raio-grande); background: var(--cor-fundo-escuro); color: var(--cor-texto-creme); }
+.numeros__peso strong { color: var(--cor-principal); }
+.numeros__barra { display: flex; height: 2.75rem; border-radius: .6rem; overflow: hidden; background: rgb(255 255 255 / .1); font-weight: var(--peso-negrito); }
+.numeros__barra span { display: grid; place-items: center; width: 40%; background: var(--cor-principal); color: var(--cor-sobre-principal); }
+.numeros__barra i { display: grid; place-items: center end; flex: 1; padding-right: var(--esp-4); font-style: normal; }
+.numeros__fonte { margin-top: var(--esp-4); color: var(--cor-texto-suave); font-size: var(--fs-pequeno); }
+
+.card-tecnica { display: flex; flex-direction: column; width: min(17rem, 78vw); aspect-ratio: auto; min-height: 22rem; padding: var(--esp-5); border: 1px solid var(--cor-linha-escura); background: linear-gradient(160deg, #0F3F3A, #082724 70%); }
+.card-tecnica--forte { border-color: color-mix(in srgb, var(--cor-principal) 45%, transparent); background: linear-gradient(160deg, color-mix(in srgb, var(--cor-principal) 30%, #0B322E), #082724 72%); }
+.card-tecnica .tag { align-self: flex-start; text-transform: none; letter-spacing: 0; }
+.card-tecnica p { margin-top: var(--esp-3); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); }
+.card-tecnica .card-tecnica__qtd { margin-top: var(--esp-5); color: var(--cor-texto-claro); }
+.card-tecnica__qtd b { display: block; font-family: var(--fonte-titulo); font-size: 3.5rem; font-weight: var(--peso-titulo); line-height: 1; letter-spacing: -.03em; }
+.card-tecnica .card-tecnica__nome { position: static; margin-top: var(--esp-4); padding: 0; background: none; }
+.tecnicas__setas { align-self: end; justify-self: end; }
+.tecnicas__trilho:focus-visible { outline: 2px solid var(--cor-principal); outline-offset: 4px; }
+.tecnicas__nota { margin-top: var(--esp-6); color: var(--cor-texto-creme); max-width: 60ch; }
+
+.dia__grade { display: grid; gap: var(--esp-6); }
+.dia__lista { display: grid; border-top: 1px solid var(--cor-fio-quente); }
+.dia__lista li { display: grid; grid-template-columns: 5.5rem 1fr; gap: var(--esp-4); align-items: baseline; padding-block: var(--esp-5); border-bottom: 1px solid var(--cor-fio-quente); }
+.dia__lista b { font-family: var(--fonte-titulo); font-size: 1.5rem; color: var(--cor-principal-texto); }
+.dia__lista strong { display: block; }
+.dia__lista span { color: var(--cor-texto-suave); }
+.dia__fecho { margin-top: var(--esp-5); font-size: var(--fs-lead); max-width: 36ch; }
+
+.provas__etiqueta { margin-top: var(--esp-3); text-align: center; }
+.provas__etiqueta .tag { text-transform: none; letter-spacing: 0; font-size: var(--fs-pequeno); }
+.provas__grade .imagem-vazia { text-transform: none; letter-spacing: 0; font-size: var(--fs-pequeno); background: repeating-linear-gradient(135deg, #E2EEE9 0 12px, #D8E8E1 12px 24px); }
+
+.planos__grade { display: grid; gap: var(--esp-5); margin-top: var(--esp-7); align-items: start; }
+.caixa-preco { text-align: left; }
+.caixa-preco--principal { border-color: var(--cor-principal); box-shadow: var(--sombra-escura), 0 0 60px color-mix(in srgb, var(--cor-principal) 18%, transparent); }
+.caixa-preco h3 { font-size: var(--fs-h3); }
+.caixa-preco__apoio { margin-top: var(--esp-1); color: var(--cor-principal); font-weight: var(--peso-forte); }
+.caixa-preco__valor { justify-content: flex-start; flex-wrap: wrap; margin-top: var(--esp-5); }
+.caixa-preco__valor strong { font-size: clamp(3.25rem, 2.6rem + 2.6vw, 4.5rem); }
+.caixa-preco .lista-oferta { margin-top: var(--esp-5); }
+.caixa-preco__letra { margin-top: var(--esp-4); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); }
+
+.garantia .titulo-secao { max-width: 24ch; }
+.chamada-final { display: grid; justify-items: center; gap: var(--esp-5); text-align: center; }
+.chamada-final .titulo-secao { max-width: 24ch; }
+.chamada-final p { color: var(--cor-texto-suave); }
+.rodape { border-top: 1px solid var(--cor-linha-clara); }
+.rodape__aviso { font-size: var(--fs-pequeno); opacity: 1; }
+.faq__resposta { font-size: var(--fs-corpo); }
+.bonus__grade .tema { font-size: clamp(.5rem, 3.6cqw, .8125rem); }
+
+@media (max-width: 400px) { .faixa-topo { font-size: .8125rem; } }
+@media (max-width: 767px) {
+    .hero__conteudo { margin-top: 0; padding-top: calc(var(--cabecalho-altura) + var(--esp-2)); }
+    .hero__titulo { font-size: clamp(1.75rem, 8.2vw, 2.25rem); }
+    .hero__subtitulo { margin-top: var(--esp-4); }
+    .hero .botao { margin-top: var(--esp-5); }
+    .solucao__fecho, .chamada-final { justify-items: stretch; }
+}
+@media (min-width: 768px) {
+    .amostras__grade, .numeros__grade { grid-template-columns: repeat(3, 1fr); }
+    .numeros__peso { grid-template-columns: 1.2fr 1fr; align-items: center; padding: var(--esp-7) var(--esp-6); }
+    .dia__grade { grid-template-columns: .85fr 1.15fr; column-gap: var(--esp-8); align-items: start; }
+    .planos__grade { grid-template-columns: 1.15fr .85fr; }
+    .bonus__grade { grid-template-columns: repeat(3, 1fr); }
+    .caixa-preco { padding: var(--esp-7) var(--esp-6); }
+}
+@media (min-width: 1024px) {
+    .hero__linha { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; width: 100%; max-width: calc(var(--container) + var(--gutter) * 2); margin-inline: auto; }
+    .hero__conteudo { padding-block: calc(var(--cabecalho-altura) + var(--esp-6)) var(--esp-7); }
+    .hero__palco { background: none; padding-block: calc(var(--cabecalho-altura) + var(--esp-4)) var(--esp-6); }
+}
+
+.faq-secao--clara .faq { border-color: var(--cor-linha-clara); }
+.faq-secao--clara .faq summary::after { color: var(--cor-principal-texto); }
+.faq-secao--clara .faq summary:focus-visible { outline-color: var(--cor-principal-texto); }
+.faq-secao--clara .faq__resposta { color: var(--cor-texto-suave); }
+.chamada-final p { color: var(--cor-texto-creme); }
+.rodape { border-top: 0; }
+.cabecalho .botao--pequeno { min-height: 2.75rem; }
+.junto { white-space: nowrap; }
+
+@media (max-width: 1023px) { .hero__palco { background: linear-gradient(#041917, transparent 30%, transparent 85%, #041917), url("../img/hero-fundo-celular.webp") center / cover no-repeat; } }
+
+@media (max-width: 767px) { .provas__grade .imagem-vazia { aspect-ratio: 16 / 9; } }
+
+.card-tecnica--forte p { color: var(--cor-texto-creme); }
+.pilar__numero { background: radial-gradient(circle at 50% 60%, #EFFFF6 0%, var(--cor-principal) 60%, color-mix(in srgb, var(--cor-principal) 80%, #04211B) 100%); color: #04211B; }
+
+:root { --cabecalho-altura: 0rem; }
+.hero__conteudo { padding-top: var(--esp-6); }
+.chamada-final p { color: var(--cor-texto-suave); }
+@media (min-width: 1024px) { .hero { min-height: clamp(34rem, 44vw, 46rem); } .hero__conteudo { padding-block: var(--esp-7); } .hero__palco { padding-block: var(--esp-7); } }
+
+main .titulo-secao, main .subtitulo-secao, .hero__titulo, .hero__subtitulo, .numeros__alerta, .tecnicas__nota, .dia__fecho, .para-quem__fecho p { margin-inline: auto; text-align: center; }
+.hero__conteudo { display: grid; justify-items: center; text-align: center; }
+.hero__notas { text-wrap: balance; }
+.botao:not(.botao--pequeno) { padding-left: calc(var(--esp-2) + 2.25rem); }
+.botao > span { flex: 1; text-align: center; }
+.amostra { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+.amostra__play { width: 4rem; height: 4rem; }
+.problema__texto, .numeros__peso, .numeros__fonte { text-align: center; }
+.problema__lista li { justify-content: center; text-align: center; }
+.problema__lista li::before { display: none; }
+.numero { justify-items: center; text-align: center; }
+.card-tecnica { align-items: center; text-align: center; }
+.card-tecnica .tag { align-self: center; }
+.tecnicas__topo { grid-template-columns: 1fr; justify-items: center; }
+.tecnicas__setas { justify-self: center; }
+.dia__grade, .para-quem__grade { grid-template-columns: minmax(0, 1fr); max-width: calc(44rem + var(--gutter) * 2); }
+.dia .titulo-secao, .para-quem .titulo-secao { max-width: 24ch !important; }
+.dia__lista li { grid-template-columns: 1fr; justify-items: center; gap: var(--esp-1); text-align: center; }
+.dia__lista b { font-size: 1.75rem; }
+.para-quem__intro { position: static; gap: var(--esp-5); }
+.para-quem__placar { width: 100%; margin-inline: auto; }
+.para-quem__contagem { justify-content: center; }
+.para-quem__lista { width: fit-content; max-width: 100%; margin-inline: auto; }
+.para-quem__fecho { justify-items: center; }
+.card-bonus { text-align: center; }
+.card-bonus .tag { align-self: center; }
+.card-bonus > p { margin-inline: auto; max-width: 42ch; }
+.tema { text-align: left; }
+.caixa-preco { text-align: center; }
+.caixa-preco__valor { justify-content: center; }
+.caixa-preco .lista-oferta { width: fit-content; margin-inline: auto; text-align: left; }
+@media (min-width: 1024px) {
+    .hero { min-height: 0; background: #041917 url("../img/hero-fundo.webp") center bottom / cover no-repeat; }
+    .hero__linha { grid-template-columns: 1fr; }
+    .hero__titulo { max-width: 20ch; }
+    .hero__conteudo { padding-block: var(--esp-7) 0; }
+    .hero__palco { padding-block: var(--esp-6) var(--esp-7); background: none; }
+}
+.hero__titulo { text-wrap: balance; }
+.hero__titulo em { display: block; }
+@media (max-width: 767px) {
+    .caixa-preco .botao { padding-left: var(--esp-4); }
+    .tecnicas__trilho { --folga: calc(50vw - min(17rem, 78vw) / 2); padding-inline: calc(var(--folga) - var(--gutter)) var(--folga); }
+}
+
+.faq-centro { max-width: calc(46rem + var(--gutter) * 2); }
+.faq-centro__grupo { margin-top: var(--esp-7); padding-bottom: var(--esp-3); border-bottom: 1px solid var(--cor-linha-clara); color: var(--cor-principal-texto); font-size: 1.125rem; text-align: center; }
+.faq-centro__grupo:first-child { margin-top: var(--esp-6); }
+.faq-centro .faq summary { padding-left: 2.25rem; text-align: center; }
+.faq-centro .faq summary > span { flex: 1; text-wrap: balance; }
+.faq-centro .faq__resposta { max-width: 38rem; margin-inline: auto; text-align: center; text-wrap: pretty; }
+.painel-escuro .chamada-final p { color: var(--cor-texto-creme); }
+.email { color: inherit; text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
+</style>
+</head>
+
+<body>
+    
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-brilho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z"/><path d="M19 15.5c.25 1.6 1 2.35 2.5 2.5-1.5.25-2.25 1-2.5 2.5-.25-1.5-1-2.25-2.5-2.5 1.5-.15 2.25-.9 2.5-2.5Z"/></symbol>
+        <symbol id="i-seta" viewBox="0 0 74 74"><circle style="fill: var(--seta-circulo)" r="37" cy="37" cx="37"/><path style="fill: var(--seta-icone)" d="M25 35.5C24.1716 35.5 23.5 36.1716 23.5 37C23.5 37.8284 24.1716 38.5 25 38.5V35.5ZM49.0607 38.0607C49.6464 37.4749 49.6464 36.5251 49.0607 35.9393L39.5147 26.3934C38.9289 25.8076 37.9792 25.8076 37.3934 26.3934C36.8076 26.9792 36.8076 27.9289 37.3934 28.5147L45.8787 37L37.3934 45.4853C36.8076 46.0711 36.8076 47.0208 37.3934 47.6066C37.9792 48.1924 38.9289 48.1924 39.5147 47.6066L49.0607 38.0607ZM25 38.5L48 38.5V35.5L25 35.5V38.5Z"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></symbol>
+        <symbol id="i-check-circulo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.7 2.7L16.2 9"/></symbol>
+        <symbol id="i-estrela" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6L2.5 9.3l6.6-.8Z"/></symbol>
+        <symbol id="i-cadeado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+        <symbol id="i-raio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H12L11 22l8.5-11.5H12Z"/></symbol>
+        <symbol id="i-presente" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5"/><path d="M12 8C10.5 4.5 7 4.5 7 6.5S10 8 12 8Zm0 0c1.5-3.5 5-3.5 5-1.5S14 8 12 8Z"/></symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+        <symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+        <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></symbol>
+        <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2Z"/></symbol>
+        <symbol id="i-pausa" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4.5" width="4.2" height="15" rx="1.2"/><rect x="13.8" y="4.5" width="4.2" height="15" rx="1.2"/></symbol>
+        <symbol id="i-pular" viewBox="0 0 24 24" fill="currentColor"><path d="M5 5.6v12.8a.7.7 0 0 0 1.1.6l9.4-6.4v6.1h2.6V5.3h-2.6v6.1L6.1 5A.7.7 0 0 0 5 5.6Z"/></symbol>
+        <symbol id="i-nota" viewBox="0 0 24 24" fill="currentColor"><path d="M9.2 5v10.2a3.4 3.4 0 1 0 2 3.1V9l6.6-1.5v5.6a3.4 3.4 0 1 0 2 3.1V3.4a.8.8 0 0 0-1-.8L9.8 4.2a.8.8 0 0 0-.6.8Z"/></symbol>
+    </svg>
+
+    <div class="faixa-topo" id="topo"><div class="container"><p data-campo="faixa_topo"><span>Concurso Receita Federal</span> · <span>Analista-Tributário</span> · <span>Prova prevista para 21/03/2027</span><span data-contagem hidden> · Faltam <strong data-dias></strong> dias</span></p></div></div>
+
+    <main>
+        
+        <section class="hero" data-hero-desfoque>
+            <div class="hero__linha">
+                <div class="container hero__conteudo">
+                    <h1 class="hero__titulo" data-campo="hero_titulo">Até 21 de março, <strong>não dá tempo de reler 11 matérias.</strong> <em>Dá tempo de ouvir.</em></h1>
+                    <p class="hero__subtitulo" data-campo="hero_subtitulo">Memória Musical é o app com o edital de Analista-Tributário em música. Você revisa no carro, na fila e na academia, e chega à prova com as 11 matérias na cabeça.</p>
+                    <a class="botao" href="#amostras"><span data-campo="hero_botao_texto">Ouvir uma amostra grátis</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                    <p class="hero__notas" data-campo="hero_prova">Amostra sem cadastro · Celular e computador · 7 dias de garantia</p>
+                </div>
+                <div class="hero__palco" aria-hidden="true">
+                    <div class="celular"><div class="celular__tela" data-campo="hero_imagem">
+                        <div class="celular__capa"><i style="--a:0.29;--b:0.64;--d:-0.55s"></i><i style="--a:0.26;--b:0.63;--d:-0.56s"></i><i style="--a:0.57;--b:0.92;--d:-1.07s"></i><i style="--a:0.29;--b:0.81;--d:-0.39s"></i><i style="--a:0.27;--b:0.64;--d:-0.30s"></i><i style="--a:0.57;--b:0.93;--d:-1.13s"></i><i style="--a:0.52;--b:0.68;--d:-0.43s"></i><i style="--a:0.45;--b:0.89;--d:-1.20s"></i><i style="--a:0.55;--b:0.63;--d:-0.85s"></i><i style="--a:0.47;--b:0.80;--d:-0.25s"></i><i style="--a:0.39;--b:0.64;--d:-1.31s"></i><i style="--a:0.55;--b:0.82;--d:-0.42s"></i><i style="--a:0.56;--b:0.83;--d:-1.24s"></i></div>
+                        <p class="celular__faixa"><strong>Legislação Aduaneira</strong><span>Regimes aduaneiros</span></p>
+                        <div class="celular__tempo"><i></i></div>
+                        <div class="celular__controles"><svg style="transform:scaleX(-1)"><use href="#i-pular"/></svg><b><svg><use href="#i-pausa"/></svg></b><svg><use href="#i-pular"/></svg></div>
+                        <ul class="celular__fila"><li><svg><use href="#i-nota"/></svg>Imunidades tributárias</li><li><svg><use href="#i-nota"/></svg>Atos administrativos</li></ul>
+                    </div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao beneficios" id="amostras">
+            <div class="container">
+                <div class="centro" data-entrada>
+                    <h2 class="titulo-secao" style="max-width: 28ch" data-campo="amostras_titulo">Escolha a matéria que <strong>menos entra na sua cabeça</strong> e <em>dê o play.</em></h2>
+                    <p class="subtitulo-secao" data-campo="amostras_subtitulo">As três faixas abaixo saíram do edital que você vai prestar.</p>
+                </div>
+                <div class="amostras__grade">
+                    <article class="card-beneficio amostra" data-entrada data-amostra="tributaria" style="--atraso:0ms">
+                        <button class="amostra__play" type="button" aria-label="Tocar a amostra de Legislação Tributária"><svg class="i-play" aria-hidden="true"><use href="#i-play"/></svg><svg class="i-pausa" aria-hidden="true"><use href="#i-pausa"/></svg></button>
+                        <div><h3 data-campo="beneficio_titulo_1">Legislação Tributária</h3><p data-campo="beneficio_texto_1">Lucro Real: Adições, Exclusões e Compensações</p></div>
+                        <div class="amostra__tempo" aria-hidden="true"><i></i></div>
+                    </article>
+                    <article class="card-beneficio amostra" data-entrada data-amostra="irpf" style="--atraso:100ms">
+                        <button class="amostra__play" type="button" aria-label="Tocar a amostra de Imposto de Renda"><svg class="i-play" aria-hidden="true"><use href="#i-play"/></svg><svg class="i-pausa" aria-hidden="true"><use href="#i-pausa"/></svg></button>
+                        <div><h3 data-campo="beneficio_titulo_2">Imposto de Renda</h3><p data-campo="beneficio_texto_2">IRPF: Retenção na Fonte e Ajuste Anual</p></div>
+                        <div class="amostra__tempo" aria-hidden="true"><i></i></div>
+                    </article>
+                    <article class="card-beneficio amostra" data-entrada data-amostra="cbs" style="--atraso:200ms">
+                        <button class="amostra__play" type="button" aria-label="Tocar a amostra de CBS e Imposto Seletivo"><svg class="i-play" aria-hidden="true"><use href="#i-play"/></svg><svg class="i-pausa" aria-hidden="true"><use href="#i-pausa"/></svg></button>
+                        <div><h3 data-campo="beneficio_titulo_3">CBS e Imposto Seletivo</h3><p data-campo="beneficio_texto_3">O Mapa da Reforma</p></div>
+                        <div class="amostra__tempo" aria-hidden="true"><i></i></div>
+                    </article>
+                </div>
+                <p class="amostras__fecho centro" data-entrada data-campo="amostras_fecho">Ouça uma delas duas vezes. Depois, veja se o refrão volta sozinho mais tarde.</p>
+            </div>
+        </section>
+
+        <div class="painel-escuro painel-escuro--brilho-baixo">
+            <section class="secao mercado">
+                <div class="container">
+                    <div class="centro" data-entrada><h2 class="titulo-secao" style="max-width: 24ch" data-campo="mercado_titulo">Quando você chega na última matéria, <em>a primeira já sumiu.</em></h2></div>
+                    <div class="mercado__painel" data-entrada>
+                        <div class="problema__texto" data-campo="mercado_dado_texto_1">
+                            <p>Você trabalha o dia todo e abre o PDF à noite, já cansado. Vence um pedaço de Direito Tributário e, no dia seguinte, precisa seguir para Contabilidade, porque o edital é enorme.</p>
+                            <p>Três semanas depois, cai uma questão daquele pedaço. Você sabe que estudou, mas a resposta não vem.</p>
+                            <p>Isso tem nome: <strong>Matéria de Uma Leitura Só</strong>. Você passou por ela uma vez e nunca conseguiu voltar.</p>
+                            <p>Com 11 matérias e a prova marcada, reler tudo exigiria um tempo que quem trabalha não tem.</p>
+                        </div>
+                        <ul class="problema__lista" aria-hidden="true"><li style="--o:0.16;--f:1.60px">Legislação Tributária</li><li style="--o:0.24;--f:1.38px">Legislação Aduaneira</li><li style="--o:0.33;--f:1.16px">Direito Tributário e Previdenciário</li><li style="--o:0.41;--f:0.94px">Contabilidade Geral</li><li style="--o:0.50;--f:0.72px">Língua Portuguesa</li><li style="--o:0.58;--f:0.50px">Fluência em Dados</li><li style="--o:0.66;--f:0.28px">Língua Inglesa</li><li style="--o:0.75;--f:0.06px">Raciocínio Lógico-Matemático e Estatística</li><li style="--o:0.83;--f:0.00px">Direito Constitucional</li><li style="--o:0.92;--f:0.00px">Direito Administrativo</li><li style="--o:1.00;--f:0.00px">Administração Geral e Pública e Finanças Públicas</li></ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="secao pilares" id="como-funciona" style="padding-top: 0">
+                <div class="container">
+                    <div class="centro" data-entrada>
+                        <h2 class="titulo-secao" style="max-width: 26ch" data-campo="pilares_titulo"><em>O Refrão do Edital</em> traz a matéria de volta sem você reabrir o PDF.</h2>
+                        <div class="solucao__texto" data-campo="pilares_chapeu">
+                            <p>Pense numa música que você não ouve há 20 anos. Se ela tocar agora, você ainda canta o refrão.</p>
+                            <p>O app usa esse mesmo caminho. Conceito, prazo, regra e fato gerador viram letra, e a letra toca de novo quantas vezes você quiser.</p>
+                        </div>
+                    </div>
+                    <div class="pilares__palco">
+                        <div class="pilares__circulo" data-entrada aria-hidden="true"><span class="pilares__orbita"></span><span class="pilares__som"><i style="--a:0.54;--b:0.80;--d:-0.58s"></i><i style="--a:0.44;--b:0.77;--d:-0.23s"></i><i style="--a:0.32;--b:0.93;--d:-0.06s"></i><i style="--a:0.22;--b:0.85;--d:-0.39s"></i><i style="--a:0.41;--b:0.79;--d:-0.48s"></i><i style="--a:0.60;--b:0.68;--d:-0.58s"></i><i style="--a:0.28;--b:0.85;--d:-0.39s"></i></span></div>
+                        <div class="pilares__lista">
+                            <article class="pilar pilar--1" data-entrada="esquerda"><span class="pilar__numero">1</span><h3 data-campo="pilar_titulo_1"><strong>Estude</strong></h3><p data-campo="pilar_texto_1">a matéria do dia no seu curso ou PDF.</p></article>
+                            <article class="pilar pilar--2" data-entrada="direita"><span class="pilar__numero">2</span><h3 data-campo="pilar_titulo_2"><strong>Dê o play</strong></h3><p data-campo="pilar_texto_2">nas matérias que você já viu.</p></article>
+                            <article class="pilar pilar--3" data-entrada><span class="pilar__numero">3</span><h3 data-campo="pilar_titulo_3"><strong>Treine</strong></h3><p data-campo="pilar_texto_3">nas questões, com o conteúdo ainda fresco.</p></article>
+                        </div>
+                    </div>
+                    <div class="solucao__fecho" data-entrada>
+                        <p data-campo="pilares_fecho">Enquanto você estuda uma matéria, continua ouvindo as outras.</p>
+                        <a class="botao" href="#planos"><span data-campo="botao_texto_2">Quero revisar ouvindo</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="secao numeros">
+            <div class="container container--medio">
+                <div data-entrada>
+                    <h2 class="titulo-secao" data-campo="numeros_titulo">Este edital <em>não deixa você abandonar matéria.</em></h2>
+                    <p class="subtitulo-secao" data-campo="numeros_texto">Para passar na prova objetiva, você precisa de três coisas ao mesmo tempo:</p>
+                </div>
+                <div class="numeros__grade">
+                    <article class="card-beneficio numero" data-entrada><b aria-hidden="true">50%</b><p data-campo="numero_1">acertar 50% das básicas (30 de 60 questões);</p></article>
+                    <article class="card-beneficio numero" data-entrada style="--atraso:100ms"><b aria-hidden="true">50%</b><p data-campo="numero_2">acertar 50% das específicas (40 de 80 questões);</p></article>
+                    <article class="card-beneficio numero" data-entrada style="--atraso:200ms"><b aria-hidden="true">11</b><p data-campo="numero_3">não zerar nenhuma das 11 disciplinas.</p></article>
+                </div>
+                <p class="numeros__alerta" data-entrada data-campo="numeros_alerta">Você pode ir muito bem em dez matérias e cair por causa da que largou.</p>
+                <div class="numeros__peso" data-entrada>
+                    <p data-campo="numeros_peso">E duas delas pesam mais que as outras. <strong>Legislação Tributária e Legislação Aduaneira somam 88 dos 220 pontos: 40% da prova objetiva.</strong> São matérias cheias de regra, regime e prazo, daquelas que somem da memória quando ninguém revisa.</p>
+                    <div class="numeros__barra" aria-hidden="true"><span>88</span><i>220</i></div>
+                </div>
+                <p class="numeros__fonte" data-campo="mercado_fonte"><i>Fonte: Edital nº 1/2026-RFB.</i></p>
+            </div>
+        </section>
+
+        <div class="painel-escuro painel-escuro--brilho-baixo" id="materias">
+            <section class="secao tecnicas" style="border-top: 0">
+                <div class="container">
+                    <div class="tecnicas__rolagem" data-rolagem-horizontal>
+                    <div class="tecnicas__fixo">
+                    <div class="tecnicas__topo">
+                        <h2 class="titulo-secao" style="max-width: 26ch" data-entrada="esquerda" data-campo="tecnicas_titulo">O edital inteiro, <em>matéria por matéria,</em> no seu fone.</h2>
+                        <div class="tecnicas__setas">
+                            <button class="tecnicas__seta" type="button" data-carrossel-voltar aria-label="Voltar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+                            <button class="tecnicas__seta" type="button" data-carrossel-avancar aria-label="Avançar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+                        </div>
+                    </div>
+                    <div class="tecnicas__trilho" data-carrossel tabindex="0" role="region" aria-label="As 11 matérias do edital">
+                        <article class="card-tecnica card-tecnica--forte"><span class="tag">Específica (peso 2)</span><p class="card-tecnica__qtd"><b>22</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_1">Legislação Tributária</h3><p data-campo="tecnica_texto_1">Imposto de Renda, CSLL, PIS e COFINS, IPI, IOF, ITR, CIDE-Combustíveis, Simples Nacional, CBS e Imposto Seletivo</p></article>
+                        <article class="card-tecnica card-tecnica--forte"><span class="tag">Específica (peso 2)</span><p class="card-tecnica__qtd"><b>22</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_2">Legislação Aduaneira</h3><p data-campo="tecnica_texto_2">Despacho de importação e exportação, regimes aduaneiros especiais, tributos do comércio exterior, penalidades</p></article>
+                        <article class="card-tecnica card-tecnica--forte"><span class="tag">Específica (peso 2)</span><p class="card-tecnica__qtd"><b>20</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_3">Direito Tributário e Previdenciário</h3><p data-campo="tecnica_texto_3">Imunidades, obrigação, lançamento, crédito tributário, segurados, custeio. É também a matéria da discursiva</p></article>
+                        <article class="card-tecnica card-tecnica--forte"><span class="tag">Específica (peso 2)</span><p class="card-tecnica__qtd"><b>16</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_4">Contabilidade Geral</h3><p data-campo="tecnica_texto_4">Conceitos, contas, demonstrações e regras para lembrar na hora da conta</p></article>
+                        <article class="card-tecnica"><span class="tag tag--clara">Básica (peso 1)</span><p class="card-tecnica__qtd"><b>10</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_5">Língua Portuguesa</h3><p data-campo="tecnica_texto_5">Crase, concordância, regência, pontuação, coesão</p></article>
+                        <article class="card-tecnica"><span class="tag tag--clara">Básica (peso 1)</span><p class="card-tecnica__qtd"><b>10</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_6">Fluência em Dados</h3><p data-campo="tecnica_texto_6">Bancos de dados, governança, big data, segurança da informação</p></article>
+                        <article class="card-tecnica"><span class="tag tag--clara">Básica (peso 1)</span><p class="card-tecnica__qtd"><b>8</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_7">Língua Inglesa</h3><p data-campo="tecnica_texto_7">Vocabulário e estruturas para entender os textos</p></article>
+                        <article class="card-tecnica"><span class="tag tag--clara">Básica (peso 1)</span><p class="card-tecnica__qtd"><b>8</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_8">Raciocínio Lógico-Matemático e Estatística</h3><p data-campo="tecnica_texto_8">Conectivos, equivalências, fórmulas e conceitos de estatística</p></article>
+                        <article class="card-tecnica"><span class="tag tag--clara">Básica (peso 1)</span><p class="card-tecnica__qtd"><b>8</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_9">Direito Constitucional</h3><p data-campo="tecnica_texto_9">Direitos fundamentais, competências, Poderes, controle de constitucionalidade</p></article>
+                        <article class="card-tecnica"><span class="tag tag--clara">Básica (peso 1)</span><p class="card-tecnica__qtd"><b>8</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_10">Direito Administrativo</h3><p data-campo="tecnica_texto_10">Atos, poderes, Lei 8.112, licitações, improbidade</p></article>
+                        <article class="card-tecnica"><span class="tag tag--clara">Básica (peso 1)</span><p class="card-tecnica__qtd"><b>8</b> questões</p><h3 class="card-tecnica__nome" data-campo="tecnica_11">Administração Geral e Pública e Finanças Públicas</h3><p data-campo="tecnica_texto_11">Funções da administração, modelos de gestão, governança, receitas públicas</p></article>
+                    </div>
+                    </div>
+                    </div>
+                    <p class="tecnicas__nota" data-entrada data-campo="tecnicas_texto">Em Contabilidade e Raciocínio Lógico, a música fixa conceito, fórmula e regra. A conta você treina nas questões.</p>
+                </div>
+            </section>
+        </div>
+
+        <section class="secao dia">
+            <div class="container dia__grade">
+                <div data-entrada="esquerda">
+                    <h2 class="titulo-secao" style="max-width: 16ch" data-campo="dia_titulo">Sua terça-feira <em>já tem hora de revisão.</em></h2>
+                </div>
+                <div data-entrada="direita">
+                    <ul class="dia__lista">
+                        <li><b>7h20</b><p data-campo="dia_1"><strong>a caminho do trabalho:</strong> <span>regimes aduaneiros.</span></p></li>
+                        <li><b>12h40</b><p data-campo="dia_2"><strong>na fila do almoço:</strong> <span>imunidades tributárias.</span></p></li>
+                        <li><b>18h30</b><p data-campo="dia_3"><strong>na academia:</strong> <span>atos administrativos.</span></p></li>
+                        <li><b>21h</b><p data-campo="dia_4"><strong>na mesa:</strong> <span>a matéria nova do dia, com três temas de outras matérias já revisados.</span></p></li>
+                    </ul>
+                    <p class="dia__fecho" data-campo="dia_fecho">A noite continua sendo do estudo pesado. O resto do dia vira revisão.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao para-quem" style="padding-top: 0">
+            <div class="container para-quem__grade">
+                <div class="para-quem__intro" data-entrada="esquerda">
+                    <h2 class="titulo-secao" data-campo="para_quem_titulo">Marque o que é <em>verdade para você:</em></h2>
+                    <div class="para-quem__placar" aria-hidden="true">
+                        <p class="para-quem__contagem"><strong data-marcados>0</strong> <span>de <span data-total>5</span></span></p>
+                        <div class="para-quem__barra" data-barra><span></span><span></span><span></span><span></span><span></span></div>
+                    </div>
+                </div>
+                <div class="para-quem__conteudo" data-entrada="direita">
+                    <div class="para-quem__lista" data-marcar style="margin-top:0">
+                        <button class="caixa-marcar" type="button" aria-pressed="false"><span class="caixa-marcar__quadro"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span data-campo="para_quem_item_1">Trabalho o dia todo e estudo com o que sobra.</span></button>
+                        <button class="caixa-marcar" type="button" aria-pressed="false"><span class="caixa-marcar__quadro"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span data-campo="para_quem_item_2">Comecei agora e tenho medo de ter chegado tarde.</span></button>
+                        <button class="caixa-marcar" type="button" aria-pressed="false"><span class="caixa-marcar__quadro"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span data-campo="para_quem_item_3">Não sou da área e os termos ainda soam estranhos.</span></button>
+                        <button class="caixa-marcar" type="button" aria-pressed="false"><span class="caixa-marcar__quadro"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span data-campo="para_quem_item_4">Estudo em um dia e no outro já não lembro.</span></button>
+                        <button class="caixa-marcar" type="button" aria-pressed="false"><span class="caixa-marcar__quadro"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span data-campo="para_quem_item_5">Já pensei em largar uma matéria inteira.</span></button>
+                    </div>
+                    <div class="para-quem__fecho">
+                        <p data-campo="para_quem_fecho">Se marcou uma, dê o play nas amostras. <strong>O app foi feito para a sua rotina.</strong></p>
+                        <p data-campo="para_quem_cargo">O cargo aceita graduação em qualquer área, então o diploma que você já tem serve. O salário inicial é de R$&nbsp;12.735,99.</p>
+                        <a class="botao" href="#amostras"><span data-campo="botao_texto_3">Ouvir as amostras</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao provas">
+            <div class="container container--medio">
+                <div class="centro" data-entrada>
+                    <h2 class="titulo-secao" style="max-width: 26ch" data-campo="provas_titulo">Quem já revisa com <strong>a Memória Musical</strong></h2>
+                    <p class="subtitulo-secao" data-campo="provas_subtitulo">A Memória Musical já é usada por quem estuda para concursos de Enfermagem. Estes relatos são de alunas de lá. A versão de Analista-Tributário é nova e usa o mesmo método, com o seu edital.</p>
+                </div>
+                <div class="provas__grade">
+                    <div data-entrada style="--atraso:0ms"><div class="imagem-vazia" data-campo="prova_print_1"><span><mark class="falta">[INSERIR print do relato]</mark></span></div><p class="provas__etiqueta"><span class="tag tag--clara">Aluna de Enfermagem</span></p></div>
+                    <div data-entrada style="--atraso:100ms"><div class="imagem-vazia" data-campo="prova_print_2"><span><mark class="falta">[INSERIR print do relato]</mark></span></div><p class="provas__etiqueta"><span class="tag tag--clara">Aluna de Enfermagem</span></p></div>
+                    <div data-entrada style="--atraso:200ms"><div class="imagem-vazia" data-campo="prova_print_3"><span><mark class="falta">[INSERIR print do relato]</mark></span></div><p class="provas__etiqueta"><span class="tag tag--clara">Aluna de Enfermagem</span></p></div>
+                </div>
+                <div class="provas__cta" data-entrada><a class="botao" href="#planos"><span data-campo="botao_texto_5">Quero o meu edital em música</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a></div>
+            </div>
+        </section>
+
+        <div class="painel-escuro">
+            <div class="faixa-bonus" aria-hidden="true">
+                <div class="faixa-rolante" data-rolante="direita"><div class="faixa-rolante__grupo"><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span></div><div class="faixa-rolante__grupo"><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span></div></div>
+                <div class="faixa-rolante" data-rolante><div class="faixa-rolante__grupo"><span class="faixa-rolante__item" data-campo="faixa_texto"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span></div><div class="faixa-rolante__grupo"><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span><span class="faixa-rolante__item"><svg><use href="#i-presente"/></svg>Bônus do trimestral</span></div></div>
+            </div>
+
+            <section class="secao bonus">
+                <div class="container">
+                    <div class="centro" data-entrada><h2 class="titulo-secao" style="max-width: 26ch" data-campo="bonus_titulo">No plano trimestral, você também sabe <em>o que ouvir e quando.</em></h2></div>
+                    <div class="bonus__grade">
+                        <article class="card-bonus" data-entrada>
+                            <div class="tema" aria-hidden="true" data-campo="bonus_cena_1">
+                                <div class="anim-pc tema__cartao" data-etapa="pronto" data-final="pronto" data-sequencia="inicio:600,um:800,dois:800,tres:900,pronto:2800">
+                                    <p class="anim-pc__topo"><span>Mapa do Edital</span><span>Questões</span></p>
+                                    <ul class="anim-pc__lista">
+                                        <li class="anim-pc__lead anim-pc__lead--1"><span class="anim-pc__avatar">1</span><span class="anim-pc__nome">Legislação Tributária</span><span class="anim-pc__status">22</span></li>
+                                        <li class="anim-pc__lead anim-pc__lead--2"><span class="anim-pc__avatar">2</span><span class="anim-pc__nome">Legislação Aduaneira</span><span class="anim-pc__status">22</span></li>
+                                        <li class="anim-pc__lead anim-pc__lead--3"><span class="anim-pc__avatar">3</span><span class="anim-pc__nome">Direito Tributário</span><span class="anim-pc__status">20</span></li>
+                                    </ul>
+                                </div>
+                                <span class="tema__selo">Ordem de Escuta</span>
+                            </div>
+                            <span class="tag tag--clara" data-campo="bonus_tag_1">Bônus 1</span>
+                            <h3 data-campo="bonus_titulo_1">Mapa do Edital + Ordem de Escuta</h3>
+                            <p data-campo="bonus_texto_1">O que mais pesa em cada matéria e o que ouvir em cada semana até a prova. Você abre o app e já sabe por onde começar.</p>
+                        </article>
+                        <article class="card-bonus" data-entrada style="--atraso:100ms">
+                            <div class="tema" aria-hidden="true" data-campo="bonus_cena_2">
+                                <div class="anim-si tema__cartao" data-etapa="pronto" data-final="pronto" data-sequencia="inicio:700,escolhe:1100,certo:1100,placar:1300,pronto:2800">
+                                    <p class="anim-si__topo"><span>Direito Tributário</span><span>FGV</span></p>
+                                    <p class="anim-si__pergunta">Qual norma prevê as imunidades?</p>
+                                    <ul class="anim-si__opcoes">
+                                        <li class="anim-si__opcao">A · Decreto</li>
+                                        <li class="anim-si__opcao anim-si__opcao--certa">B · Constituição</li>
+                                        <li class="anim-si__opcao">C · Portaria</li>
+                                        <li class="anim-si__opcao">D · Resolução</li>
+                                    </ul>
+                                    <div class="anim-si__barra"><span class="anim-si__preenche"></span></div>
+                                </div>
+                                <span class="tema__selo">Questão comentada</span>
+                            </div>
+                            <span class="tag tag--clara" data-campo="bonus_tag_2">Bônus 2</span>
+                            <h3 data-campo="bonus_titulo_2">Questões comentadas da FGV</h3>
+                            <p data-campo="bonus_texto_2">Das 11 matérias, para testar o que a música fixou no estilo da sua banca.</p>
+                        </article>
+                        <article class="card-bonus" data-entrada style="--atraso:200ms">
+                            <div class="tema" aria-hidden="true" data-campo="bonus_cena_3">
+                                <div class="anim-ro" data-etapa="pronto" data-final="pronto" data-sequencia="inicio:600,cliente:1200,digitando:1100,resposta:1300,pronto:2800">
+                                    <p class="anim-ro__msg anim-ro__msg--cliente tema__cartao">Qual matéria você vai ouvir hoje?</p>
+                                    <div class="anim-ro__digitando tema__cartao"><i></i><i></i><i></i></div>
+                                    <p class="anim-ro__msg anim-ro__msg--voce">Regimes aduaneiros, no caminho do trabalho.</p>
+                                    <p class="anim-ro__perfil tema__cartao"><span>Comunidade</span><strong>Analista-Tributário</strong></p>
+                                </div>
+                            </div>
+                            <span class="tag tag--clara" data-campo="bonus_tag_3">Bônus 3</span>
+                            <h3 data-campo="bonus_titulo_3">Comunidade de Analista-Tributário</h3>
+                            <p data-campo="bonus_texto_3">Só com quem vai prestar este concurso, no mesmo dia que você.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="secao oferta" id="planos">
+                <div class="container container--medio">
+                    <div class="centro" data-entrada><h2 class="titulo-secao" data-campo="oferta_titulo">Escolha como chegar até <span class="junto">21 de março.</span></h2></div>
+                    <div class="planos__grade">
+                        <article class="caixa-preco caixa-preco--principal" data-entrada>
+                            <h3 data-campo="plano_nome_1">Trimestral</h3>
+                            <p class="caixa-preco__apoio" data-campo="plano_apoio_1">o plano até a prova</p>
+                            <p class="caixa-preco__valor"><span data-campo="oferta_parcelas">R$</span><strong data-campo="preco">97</strong><span data-campo="preco_centavos">a cada 3 meses</span></p>
+                            <p class="caixa-preco__avista" data-campo="preco_avista">Sai a R$&nbsp;32,33 por mês.<br>Três meses no plano mensal custariam R$&nbsp;141. Aqui você economiza R$&nbsp;44 e leva os bônus.</p>
+                            <ul class="lista-oferta">
+                                <li><svg aria-hidden="true"><use href="#i-check-circulo"/></svg><span data-campo="oferta_item_1">Músicas das 11 matérias do edital</span></li>
+                                <li><svg aria-hidden="true"><use href="#i-check-circulo"/></svg><span data-campo="oferta_item_2">Celular e computador</span></li>
+                                <li><svg aria-hidden="true"><use href="#i-check-circulo"/></svg><span data-campo="oferta_item_3">Mapa do Edital + Ordem de Escuta</span></li>
+                                <li><svg aria-hidden="true"><use href="#i-check-circulo"/></svg><span data-campo="oferta_item_4">Questões comentadas da FGV</span></li>
+                                <li><svg aria-hidden="true"><use href="#i-check-circulo"/></svg><span data-campo="oferta_item_5">Comunidade de Analista-Tributário</span></li>
+                                <li><svg aria-hidden="true"><use href="#i-check-circulo"/></svg><span data-campo="oferta_item_6">7 dias de garantia</span></li>
+                            </ul>
+                            <a class="botao" href="#planos" data-checkout="trimestral"><span data-campo="botao_texto_6">Quero o trimestral com os bônus</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                            <p class="caixa-preco__letra" data-campo="plano_letra_1">Renova automaticamente a cada 3 meses, por R$&nbsp;97. Você paga no Pix ou no cartão, em até 3 vezes. Para cancelar, escreva para o suporte.</p>
+                        </article>
+                        <article class="caixa-preco" data-entrada style="--atraso:100ms">
+                            <h3 data-campo="plano_nome_2">Mensal</h3>
+                            <p class="caixa-preco__valor"><span>R$</span><strong data-campo="preco_mensal">47</strong><span>por mês</span></p>
+                            <p class="caixa-preco__avista" data-campo="plano_texto_2">Não inclui os bônus.</p>
+                            <ul class="lista-oferta">
+                                <li><svg aria-hidden="true"><use href="#i-check-circulo"/></svg><span data-campo="mensal_item_1">Músicas das 11 matérias do edital</span></li>
+                                <li><svg aria-hidden="true"><use href="#i-check-circulo"/></svg><span data-campo="mensal_item_2">Celular e computador</span></li>
+                                <li><svg aria-hidden="true"><use href="#i-check-circulo"/></svg><span data-campo="mensal_item_3">7 dias de garantia</span></li>
+                            </ul>
+                            <a class="botao" href="#planos" data-checkout="mensal"><span data-campo="botao_texto_mensal">Quero começar pelo mensal</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                            <p class="caixa-preco__letra" data-campo="plano_letra_2">Renova automaticamente todo mês, por R$&nbsp;47. Para cancelar, escreva para o suporte.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="secao garantia">
+                <div class="container container--estreito centro">
+                    <div class="garantia__selo" data-entrada aria-hidden="true">
+                        <svg class="texto-circulo" viewBox="0 0 200 200">
+                            <defs><path id="circulo-garantia" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0"/></defs>
+                            <text fill="currentColor"><textPath href="#circulo-garantia" textLength="522" lengthAdjust="spacing" data-campo="garantia_circulo">7 dias de garantia · 7 dias de garantia ·</textPath></text>
+                        </svg>
+                        <div class="garantia__selo-miolo"><strong data-campo="garantia_dias">7</strong><span>dias</span></div>
+                    </div>
+                    <h2 class="titulo-secao" data-entrada data-campo="garantia_titulo"><em>Ouça por 7 dias.</em> Se não servir para você, devolvemos o dinheiro.</h2>
+                    <p data-entrada data-campo="garantia_texto">Entre no app, ouça as matérias que mais te travam e leve para a sua rotina. Se não gostar, peça o reembolso em até 7 dias depois da compra, por <a class="email" href="mailto:memoriamusicalsuporte@gmail.com">memoriamusicalsuporte@gmail.com</a>. Você recebe de volta tudo o que pagou.</p>
+                </div>
+            </section>
+        </div>
+
+        <section class="secao faq-secao faq-secao--clara" id="perguntas">
+            <div class="container faq-centro">
+                <h2 class="titulo-secao" data-entrada data-campo="faq_titulo">Ficou alguma dúvida?</h2>
+                <div class="faq-centro__lista" data-faq>
+                    <h3 class="faq-centro__grupo" data-campo="faq_grupo_1">O seu tempo e a prova</h3>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_1">Ainda dá tempo de começar?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_1"><p>Dá, se você escolher por onde. Comece por Legislação Tributária e Legislação Aduaneira, que somam 40% da prova objetiva. Estude um tema à noite, ouça a música dele no dia seguinte e siga para o próximo.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_2">Trabalho o dia todo. Quanto tempo preciso por dia?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_2"><p>Comece com uns 20 minutos. Eles saem do trajeto, da fila ou da academia, e a sua hora de estudo à noite continua inteira.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_3">Já estudo há bastante tempo. Ainda serve para mim?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_3"><p>Serve. Quem já viu muita matéria tem mais coisa para esquecer. Você ouve as que ficaram para trás enquanto fecha as que faltam.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_4">Não sou da área. Vou entender?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_4"><p>O cargo aceita graduação em qualquer área. A música apresenta os termos, e você se acostuma com eles de tanto ouvir. Para entender um assunto do zero, use junto com o seu curso ou PDF.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_5">Vou prestar <span style="white-space:nowrap">Auditor-Fiscal</span>. O app serve?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_5"><p>Este app foi feito para o edital de Analista-Tributário. As provas dos dois cargos são no mesmo dia, então é preciso escolher um. Se você escolheu Analista-Tributário, ele é para você.</p></div>
+                    </details>
+                    <h3 class="faq-centro__grupo" data-campo="faq_grupo_2">As músicas</h3>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_6">Dá mesmo para aprender uma matéria tão séria com música?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_6"><p>Você ainda sabe letras que ouviu há 20 anos. Aqui, a letra é regra, prazo e conceito do seu edital. Ouça uma amostra duas vezes e veja se o refrão volta sozinho.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_7">Já tentei ouvir aula em áudio e não funcionou. Qual a diferença?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_7"><p>Na aula em áudio, você se distrai um minuto e perde o fio da explicação. Na música, o ponto principal volta no refrão. E, se passou, é só ouvir de novo.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_8">A FGV cobra mais do que lei decorada. Só ouvir basta?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_8"><p>Só ouvir, não. Você precisa entender a matéria e treinar questões. A música cuida de uma parte: fazer a regra, o prazo e o conceito estarem na memória quando a questão pedir.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_9">Como funciona em Contabilidade e Raciocínio Lógico?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_9"><p>A música fixa conceito, fórmula e regra. A conta você treina nas questões.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_10">Preciso largar meu curso ou meu PDF?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_10"><p>Não, continue com eles. O curso explica e as questões treinam. A música é a revisão que não cabe na sua noite.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_11">Preciso cantar ou ter ouvido musical?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_11"><p>Não. É só dar o play e ouvir.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_12">As músicas seguem o edital novo?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_12"><p>Sim. Elas são criadas a partir do Edital nº 1/2026 da Receita Federal, cargo de Analista-Tributário, com CBS e Imposto Seletivo.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_13">Existe música grátis na internet, e eu poderia fazer as minhas. Por que assinar?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_13"><p>Porque procurar, conferir e organizar 11 matérias toma o tempo que você tem para estudar. Aqui o edital já vem pronto, matéria por matéria.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_14">Vi um app de música mais barato. Qual a diferença?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_14"><p>Ele atende vários concursos. Este é só do seu edital.</p></div>
+                    </details>
+                    <h3 class="faq-centro__grupo" data-campo="faq_grupo_3">Planos, acesso e pagamento</h3>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_15">Qual plano eu escolho?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_15"><p>Se você vai estudar até a prova, o trimestral: são 3 meses por R$&nbsp;97, com o Mapa do Edital, a Ordem de Escuta, as questões comentadas e a comunidade. O mensal custa R$&nbsp;47, tem as mesmas músicas e não inclui os bônus.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_16">Quando e onde eu acesso?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_16"><p>Assim que o pagamento é confirmado. Você ouve no celular, no tablet ou no computador.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_17">Funciona sem internet?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_17"><p>Sim. Você ouve mesmo sem internet, no ônibus, no metrô ou na estrada.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_18">Quais são as formas de pagamento?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_18"><p>Pix ou cartão. No cartão, dá para parcelar o plano trimestral em até 3 vezes.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_19">A assinatura renova sozinha? Vou pagar de novo antes da prova?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_19"><p>Renova: o mensal todo mês e o trimestral a cada 3 meses. No trimestral, a primeira renovação só vem 3 meses depois da compra. Com a prova em 21 de março, você não paga renovação até lá. Para cancelar, escreva para <a class="email" href="mailto:memoriamusicalsuporte@gmail.com">memoriamusicalsuporte@gmail.com</a>.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_20">E se a data da prova mudar?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_20"><p>21 de março é a data provável que está no edital. Se ela mudar, o seu acesso continua enquanto a assinatura estiver ativa.</p></div>
+                    </details>
+                    <details class="faq">
+                        <summary><span data-campo="faq_pergunta_21">E se eu não gostar?</span></summary>
+                        <div class="faq__resposta" data-campo="faq_resposta_21"><p>Peça o reembolso em até 7 dias depois da compra, por <a class="email" href="mailto:memoriamusicalsuporte@gmail.com">memoriamusicalsuporte@gmail.com</a>. Você recebe de volta tudo o que pagou.</p></div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <div class="painel-escuro painel-escuro--brilho-baixo">
+                    <section class="secao">
+                <div class="container chamada-final" data-entrada>
+                    <h2 class="titulo-secao" data-campo="final_titulo">A prova é em 21 de março. <em>Seu próximo trajeto pode ser a primeira revisão.</em></h2>
+                    <p data-campo="final_texto">Coloque o fone e comece pela matéria que você mais tem medo de zerar.</p>
+                    <a class="botao" href="#planos"><span data-campo="botao_texto_7">Começar a ouvir hoje</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                    <p data-campo="final_nota">Trimestral: R$&nbsp;97 a cada 3 meses · 7 dias de garantia</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape__linha">
+            <a class="marca" href="#topo" aria-label="Memória Musical, início"><span class="marca__simbolo"><svg aria-hidden="true"><use href="#i-nota"/></svg></span><span class="marca__nome" data-campo="logo_rodape">Memória Musical<small>Analista-Tributário</small></span></a>
+            <p class="rodape__aviso" data-campo="rodape_aviso">Material independente, sem vínculo com a Receita Federal ou a FGV. Data provável da prova, conforme o Edital nº 1/2026-RFB.</p>
+            <p data-campo="rodape_texto">Suporte: <a class="email" href="mailto:memoriamusicalsuporte@gmail.com">memoriamusicalsuporte@gmail.com</a> <mark class="falta">[INSERIR termos e privacidade]</mark></p>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+
+(() => {
+    if (typeof Lenis === 'undefined' || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const lenis = new Lenis({ duration: 1.1, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
+    window.lenis = lenis;
+    const raf = (tempo) => { lenis.raf(tempo); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    document.addEventListener('click', (e) => {
+        const link = e.target.closest && e.target.closest('a[href^="#"]');
+        if (!link) return;
+        const id = link.getAttribute('href');
+        if (id.length < 2) return;
+        const alvo = document.querySelector(id);
+        if (!alvo) return;
+        e.preventDefault();
+        const cabecalho = document.querySelector('[data-cabecalho]');
+        lenis.scrollTo(alvo, { offset: -(cabecalho ? cabecalho.offsetHeight : 0) });
+    });
+})();
+
+(() => {
+    const cfg = window.CONFIG_PAGINA, alvo = document.querySelector('[data-contagem]');
+    if (!cfg || !alvo) return;
+    const hoje = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    const dias = Math.round((Date.parse(cfg.dataProva + 'T00:00:00Z') - Date.parse(hoje + 'T00:00:00Z')) / 864e5);
+    if (!(dias > 1)) return;
+    alvo.querySelector('[data-dias]').textContent = dias;
+    alvo.hidden = false;
+})();
+
+(() => {
+    const cfg = window.CONFIG_PAGINA;
+    if (!cfg) return;
+    const url = new URLSearchParams(location.search), nova = {};
+    cfg.repassar.forEach((k) => { const v = url.get(k); if (v) nova[k] = v; });
+    let origem = nova;
+    try {
+        if (Object.keys(nova).length) localStorage.setItem('origem_visita', JSON.stringify({ dados: nova, em: Date.now() }));
+        const o = JSON.parse(localStorage.getItem('origem_visita') || 'null');
+        if (o && Date.now() - o.em < cfg.diasOrigem * 864e5) origem = o.dados;
+    } catch (e) { }
+    const links = { trimestral: cfg.checkoutTrimestral, mensal: cfg.checkoutMensal };
+    document.querySelectorAll('[data-checkout]').forEach((a) => {
+        const base = links[a.dataset.checkout];
+        if (!base) {
+            a.insertAdjacentHTML('afterend', '<mark class="falta falta-bloco">[INSERIR link do checkout ' + a.dataset.checkout + ']</mark>');
+            return;
+        }
+        const destino = new URL(base);
+        Object.entries(origem).forEach(([k, v]) => { if (!destino.searchParams.has(k)) destino.searchParams.set(k, v); });
+        a.href = destino.href;
+    });
+})();
+
+(() => {
+    const cfg = window.CONFIG_PAGINA;
+    if (!cfg) return;
+    const todas = [];
+    document.querySelectorAll('[data-amostra]').forEach((card) => {
+        const botao = card.querySelector('.amostra__play'), arquivo = cfg.amostras[card.dataset.amostra];
+        const nome = card.querySelector('h3').textContent;
+        if (!arquivo) {
+            botao.disabled = true;
+            card.querySelector('p').insertAdjacentHTML('beforeend', ' <mark class="falta">[INSERIR áudio]</mark>');
+            return;
+        }
+        const audio = new Audio();
+        audio.preload = 'none';
+        audio.src = arquivo;
+        todas.push(audio);
+        const estado = () => {
+            card.classList.toggle('tocando', !audio.paused);
+            botao.setAttribute('aria-label', (audio.paused ? 'Tocar' : 'Pausar') + ' a amostra de ' + nome);
+        };
+        botao.addEventListener('click', () => {
+            if (!audio.paused) { audio.pause(); return; }
+            todas.forEach((o) => { if (o !== audio) o.pause(); });
+            audio.play().catch(estado);
+        });
+        ['play', 'pause', 'ended'].forEach((ev) => audio.addEventListener(ev, estado));
+        audio.addEventListener('timeupdate', () => card.style.setProperty('--tocado', audio.duration ? audio.currentTime / audio.duration : 0));
+    });
+})();
+
+(() => {
+    const hero = document.querySelector('[data-hero-desfoque]');
+    if (!hero || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const inicio = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hero-desfoque-inicio')) || 0.4;
+    let pendente = false;
+    const atualizar = () => {
+        pendente = false;
+        const altura = hero.offsetHeight || 1;
+        const rolado = Math.min(1, Math.max(0, -hero.getBoundingClientRect().top / altura));
+        const progresso = Math.min(1, Math.max(0, (rolado - inicio) / (1 - inicio)));
+        hero.style.setProperty('--hero-progresso', progresso.toFixed(3));
+    };
+    const pedir = () => { if (!pendente) { pendente = true; requestAnimationFrame(atualizar); } };
+    addEventListener('scroll', pedir, { passive: true });
+    addEventListener('resize', pedir);
+    atualizar();
+})();
+
+(() => {
+    const cab = document.querySelector('[data-cabecalho]');
+    if (!cab) return;
+    const atualizar = () => cab.classList.toggle('esta-rolado', scrollY > 40);
+    atualizar();
+    addEventListener('scroll', atualizar, { passive: true });
+})();
+
+(() => {
+    const itens = document.querySelectorAll('[data-entrada], [data-grafico]');
+    const classe = (el) => (el.hasAttribute('data-grafico') ? 'desenhou' : 'apareceu');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        itens.forEach((el) => el.classList.add(classe(el)));
+        return;
+    }
+    const obs = new IntersectionObserver((entradas) => {
+        entradas.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add(classe(e.target));
+            else if (e.boundingClientRect.top > 0) e.target.classList.remove(classe(e.target));
+        });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    itens.forEach((el) => obs.observe(el));
+})();
+
+(() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+    document.querySelectorAll('.tema [data-sequencia]').forEach((cena) => {
+        const etapas = cena.dataset.sequencia.split(',').map((par) => {
+            const [nome, ms] = par.split(':');
+            return { nome: nome.trim(), ms: Number(ms) };
+        });
+        const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
+        const ir = (i) => { cena.dataset.etapa = etapas[i].nome; };
+        let rodada = 0;
+        ir(0);
+        async function loop() {
+            const minha = ++rodada;
+            for (;;) {
+                for (let i = 0; i < etapas.length; i++) {
+                    if (minha !== rodada) return;
+                    ir(i);
+                    await espera(etapas[i].ms);
+                }
+            }
+        }
+        new IntersectionObserver(([e]) => {
+            if (e.isIntersecting) loop();
+            else { rodada++; ir(0); }
+        }, { threshold: 0.35 }).observe(cena);
+    });
+})();
+
+(() => {
+    const lista = document.querySelector('[data-marcar]');
+    if (!lista) return;
+    const secao = lista.closest('section');
+    const caixas = [...lista.querySelectorAll('.caixa-marcar')];
+    const placar = secao.querySelector('[data-marcados]');
+    const total = secao.querySelector('[data-total]');
+    const barra = secao.querySelector('[data-barra]');
+    if (total) total.textContent = caixas.length;
+    if (barra) barra.innerHTML = '<span></span>'.repeat(caixas.length);
+    const atualizar = () => {
+        const n = caixas.filter((b) => b.getAttribute('aria-pressed') === 'true').length;
+        if (placar) placar.textContent = n;
+        barra?.querySelectorAll('span').forEach((s, i) => s.classList.toggle('cheio', i < n));
+        secao.classList.toggle('tem-marcado', n > 0);
+    };
+    caixas.forEach((b) => b.addEventListener('click', () => {
+        b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+        atualizar();
+    }));
+})();
+
+(() => {
+    const area = document.querySelector('[data-rolagem-horizontal]');
+    if (!area) return;
+    const trilho = area.querySelector('.tecnicas__trilho');
+    const fixo = area.querySelector('.tecnicas__fixo');
+    const celular = matchMedia('(max-width: 767px)');
+    const reduzido = matchMedia('(prefers-reduced-motion: reduce)');
+    let distancia = 0, pendente = false;
+    const mover = () => {
+        pendente = false;
+        if (!area.classList.contains('ativo')) return;
+        const topo = parseFloat(getComputedStyle(fixo).top) || 0;
+        const percorrido = Math.min(distancia, Math.max(0, topo - area.getBoundingClientRect().top));
+        trilho.style.setProperty('--rolagem-x', (-percorrido).toFixed(1) + 'px');
+    };
+    const medir = () => {
+        const ligar = celular.matches && !reduzido.matches;
+        area.classList.toggle('ativo', ligar);
+        if (!ligar) { area.style.removeProperty('--rolagem-altura'); trilho.style.removeProperty('--rolagem-x'); return; }
+        trilho.scrollLeft = 0;
+        const ultimo = trilho.lastElementChild;
+        const respiro = parseFloat(getComputedStyle(trilho).paddingRight) || 0;
+        distancia = ultimo ? Math.max(0, ultimo.offsetLeft + ultimo.offsetWidth + respiro - trilho.clientWidth) : 0;
+        area.style.setProperty('--rolagem-altura', (fixo.offsetHeight + distancia) + 'px');
+        mover();
+    };
+    addEventListener('scroll', () => { if (!pendente) { pendente = true; requestAnimationFrame(mover); } }, { passive: true });
+    addEventListener('resize', medir);
+    celular.addEventListener('change', medir);
+    addEventListener('load', medir);
+    medir();
+})();
+
+(() => {
+    const trilho = document.querySelector('[data-carrossel]');
+    if (!trilho) return;
+    const passo = () => (trilho.querySelector('.card-tecnica')?.offsetWidth || 240) + 16;
+    document.querySelector('[data-carrossel-voltar]')?.addEventListener('click', () => trilho.scrollBy({ left: -passo(), behavior: 'smooth' }));
+    document.querySelector('[data-carrossel-avancar]')?.addEventListener('click', () => trilho.scrollBy({ left: passo(), behavior: 'smooth' }));
+})();
+
+(() => {
+    const grupo = document.querySelector('[data-faq]');
+    if (!grupo) return;
+    const itens = grupo.querySelectorAll('details');
+    itens.forEach((d) => d.addEventListener('toggle', () => {
+        if (d.open) itens.forEach((o) => { if (o !== d) o.open = false; });
+    }));
+})();
+
+(() => {
+    if (!('IntersectionObserver' in window)) return;
+    const alvos = document.querySelectorAll('.faixa-rolante, .texto-circulo, .pilar__numero, .pilares__orbita, .celular__capa i, .pilares__som i');
+    const obs = new IntersectionObserver((entradas) => {
+        entradas.forEach((e) => { e.target.style.animationPlayState = e.isIntersecting ? 'running' : 'paused'; });
+    });
+    alvos.forEach((el) => obs.observe(el));
+})();
+</script>
+</body>
+
+</html>
