@@ -7,7 +7,7 @@
     <title data-campo="titulo_pagina">Memória Musical · Analista-Tributário da Receita Federal</title>
     <meta name="description" content="Memória Musical é o app com o edital de Analista-Tributário em música. Você revisa no carro, na fila e na academia.">
     <meta name="robots" content="noindex, nofollow">
-    <meta name="site-versao" content="2026-12-23.4-A">
+    <meta name="site-versao" content="2026-12-28.1-A">
     <meta name="theme-color" content="#06211F">
     <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 
@@ -1259,6 +1259,12 @@ main .titulo-secao, main .subtitulo-secao, .hero__titulo, .hero__subtitulo, .num
 .hero__acima { margin: 0 auto var(--esp-3); font-size: var(--fs-pequeno); font-weight: var(--peso-forte); color: var(--cor-texto-creme); text-wrap: balance; }
 .hero__titulo--longo { font-size: clamp(1.4375rem, 1.1rem + 1.75vw, 2.375rem); line-height: 1.18; max-width: 26ch; }
 @media (min-width: 1024px) { .hero__titulo--longo { max-width: 30ch; } }
+
+.hero--video .hero__palco { padding-block: var(--esp-5) var(--esp-5); }
+.hero__video { width: min(17rem, 74vw); overflow: hidden; border-radius: 1.25rem; background: #000; box-shadow: 0 0 0 1px rgb(255 255 255 / .16), 0 30px 70px rgb(0 0 0 / .55); }
+.hero__acao { display: grid; justify-items: center; padding-bottom: var(--esp-7); text-align: center; }
+.hero .hero__acao .botao { margin-top: 0; }
+@media (min-width: 1024px) { .hero__video { width: 20rem; } }
 </style>
 </head>
 
@@ -1286,23 +1292,20 @@ main .titulo-secao, main .subtitulo-secao, .hero__titulo, .hero__subtitulo, .num
 
     <main>
         
-        <section class="hero" data-hero-desfoque>
+        <section class="hero hero--video">
             <div class="hero__linha">
                 <div class="container hero__conteudo">
                     <p class="hero__acima">Concurso Receita Federal 2027 · Analista-Tributário</p>
                     <h1 class="hero__titulo hero__titulo--longo">Como quem trabalha o dia inteiro pode <strong>revisar as 11 matérias do Analista-Tributário até 21 de março,</strong> <em>com músicas de 3 minutos</em></h1>
                     <p class="hero__subtitulo">As 11 matérias do edital em músicas para ouvir no trânsito, no almoço e na academia.</p>
+                    
+                </div>
+                <div class="hero__palco">
+                    <div class="hero__video"><vturb-smartplayer id="vid-6b3287af70db8fc3a316383c" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/f7f63c56-fc11-4d6b-889e-71d2f24f657c/players/6b3287af70db8fc3a316383c/v4/player.js", s.async=!0,document.head.appendChild(s); </script></div>
+                </div>
+                <div class="container hero__acao">
                     <a class="botao" href="#amostras"><span data-campo="hero_botao_texto">Ouvir uma amostra grátis</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
                     <p class="hero__notas" data-campo="hero_prova">Amostra sem cadastro · Celular e computador · 7 dias de garantia</p>
-                </div>
-                <div class="hero__palco" aria-hidden="true">
-                    <div class="celular"><div class="celular__tela" data-campo="hero_imagem">
-                        <div class="celular__capa"><i style="--a:0.29;--b:0.64;--d:-0.55s"></i><i style="--a:0.26;--b:0.63;--d:-0.56s"></i><i style="--a:0.57;--b:0.92;--d:-1.07s"></i><i style="--a:0.29;--b:0.81;--d:-0.39s"></i><i style="--a:0.27;--b:0.64;--d:-0.30s"></i><i style="--a:0.57;--b:0.93;--d:-1.13s"></i><i style="--a:0.52;--b:0.68;--d:-0.43s"></i><i style="--a:0.45;--b:0.89;--d:-1.20s"></i><i style="--a:0.55;--b:0.63;--d:-0.85s"></i><i style="--a:0.47;--b:0.80;--d:-0.25s"></i><i style="--a:0.39;--b:0.64;--d:-1.31s"></i><i style="--a:0.55;--b:0.82;--d:-0.42s"></i><i style="--a:0.56;--b:0.83;--d:-1.24s"></i></div>
-                        <p class="celular__faixa"><strong>Legislação Aduaneira</strong><span>Regimes aduaneiros</span></p>
-                        <div class="celular__tempo"><i></i></div>
-                        <div class="celular__controles"><svg style="transform:scaleX(-1)"><use href="#i-pular"/></svg><b><svg><use href="#i-pausa"/></svg></b><svg><use href="#i-pular"/></svg></div>
-                        <ul class="celular__fila"><li><svg><use href="#i-nota"/></svg>Imunidades tributárias</li><li><svg><use href="#i-nota"/></svg>Atos administrativos</li></ul>
-                    </div></div>
                 </div>
             </div>
         </section>
@@ -1774,6 +1777,9 @@ main .titulo-secao, main .subtitulo-secao, .hero__titulo, .hero__subtitulo, .num
     const cfg = window.CONFIG_PAGINA;
     if (!cfg) return;
     const todas = [];
+
+    const video = document.querySelector('vturb-smartplayer');
+    if (video) video.addEventListener('click', () => todas.forEach((o) => o.pause()), true);
     document.querySelectorAll('[data-amostra]').forEach((card) => {
         const botao = card.querySelector('.amostra__play'), arquivo = cfg.amostras[card.dataset.amostra];
         const nome = card.querySelector('h3').textContent;
@@ -1793,6 +1799,7 @@ main .titulo-secao, main .subtitulo-secao, .hero__titulo, .hero__subtitulo, .num
         botao.addEventListener('click', () => {
             if (!audio.paused) { audio.pause(); return; }
             todas.forEach((o) => { if (o !== audio) o.pause(); });
+            if (video && video.pause) video.pause();
             audio.play().catch(estado);
         });
         ['play', 'pause', 'ended'].forEach((ev) => audio.addEventListener(ev, estado));
